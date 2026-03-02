@@ -1,0 +1,330 @@
+{
+  "code": [
+    {
+      "file": "code__001.jsonl",
+      "prompt": "Write a Python function to compute the edit distance between two strings. Include complexity."
+    },
+    {
+      "file": "code__002.jsonl",
+      "prompt": "Given a list of integers, return the longest increasing subsequence length in O(n log n)."
+    },
+    {
+      "file": "code__003.jsonl",
+      "prompt": "Implement an LRU cache in Python with O(1) get and put operations."
+    },
+    {
+      "file": "code__004.jsonl",
+      "prompt": "Explain and implement topological sort on a directed graph. Detect cycles if present."
+    },
+    {
+      "file": "code__005.jsonl",
+      "prompt": "Write SQL to find the 3rd highest salary per department."
+    },
+    {
+      "file": "code__006.jsonl",
+      "prompt": "Implement binary search to find the first occurrence of a target in a sorted array."
+    },
+    {
+      "file": "code__007.jsonl",
+      "prompt": "Design a thread-safe producer-consumer queue using Python threading."
+    },
+    {
+      "file": "code__008.jsonl",
+      "prompt": "Parse a mathematical expression string and evaluate it. Handle parentheses."
+    },
+    {
+      "file": "code__009.jsonl",
+      "prompt": "Implement a trie data structure with insert, search, and startsWith methods."
+    },
+    {
+      "file": "code__010.jsonl",
+      "prompt": "Write a function to detect if a linked list has a cycle using O(1) space."
+    },
+    {
+      "file": "code__011.jsonl",
+      "prompt": "Implement merge sort and analyze its time and space complexity."
+    },
+    {
+      "file": "code__012.jsonl",
+      "prompt": "Build a rate limiter that allows at most N requests per minute per user."
+    },
+    {
+      "file": "code__013.jsonl",
+      "prompt": "Serialize and deserialize a binary tree to a string representation."
+    },
+    {
+      "file": "code__014.jsonl",
+      "prompt": "Find all anagrams in a list of strings and group them together."
+    },
+    {
+      "file": "code__015.jsonl",
+      "prompt": "Implement a min-heap from scratch with heapify, push, and pop operations."
+    },
+    {
+      "file": "code__016.jsonl",
+      "prompt": "Write a regex matcher that supports . and * wildcards."
+    },
+    {
+      "file": "code__017.jsonl",
+      "prompt": "Design a URL shortener service. Discuss hash collisions and scalability."
+    },
+    {
+      "file": "code__018.jsonl",
+      "prompt": "Count the number of islands in a 2D grid using DFS or BFS."
+    },
+    {
+      "file": "code__019.jsonl",
+      "prompt": "Find the median of two sorted arrays in O(log(m+n)) time."
+    },
+    {
+      "file": "code__020.jsonl",
+      "prompt": "Implement consistent hashing for distributed caching."
+    }
+  ],
+  "factual": [
+    {
+      "file": "factual__001.jsonl",
+      "prompt": "Explain CAP theorem with a real distributed system example."
+    },
+    {
+      "file": "factual__002.jsonl",
+      "prompt": "What is the difference between L1 and L2 regularization?"
+    },
+    {
+      "file": "factual__003.jsonl",
+      "prompt": "How does TLS handshake work at a high level?"
+    },
+    {
+      "file": "factual__004.jsonl",
+      "prompt": "What causes vanishing gradients and how do residual connections help?"
+    },
+    {
+      "file": "factual__005.jsonl",
+      "prompt": "Explain the bias-variance tradeoff with a concrete example."
+    },
+    {
+      "file": "factual__006.jsonl",
+      "prompt": "Describe how attention mechanisms work in transformer models."
+    },
+    {
+      "file": "factual__007.jsonl",
+      "prompt": "What is the difference between TCP and UDP protocols?"
+    },
+    {
+      "file": "factual__008.jsonl",
+      "prompt": "Explain backpropagation through time for recurrent networks."
+    },
+    {
+      "file": "factual__009.jsonl",
+      "prompt": "How does a bloom filter work and when would you use one?"
+    },
+    {
+      "file": "factual__010.jsonl",
+      "prompt": "What is the difference between process and thread?"
+    },
+    {
+      "file": "factual__011.jsonl",
+      "prompt": "Explain how git stores and versions files internally."
+    },
+    {
+      "file": "factual__012.jsonl",
+      "prompt": "What is the difference between authorization and authentication?"
+    },
+    {
+      "file": "factual__013.jsonl",
+      "prompt": "Describe how a database index speeds up queries."
+    },
+    {
+      "file": "factual__014.jsonl",
+      "prompt": "Explain how a blockchain maintains consensus without a central authority."
+    },
+    {
+      "file": "factual__015.jsonl",
+      "prompt": "What is the difference between precision and recall in classification?"
+    },
+    {
+      "file": "factual__016.jsonl",
+      "prompt": "How does a virtual memory system work in operating systems?"
+    },
+    {
+      "file": "factual__017.jsonl",
+      "prompt": "Explain the map-reduce paradigm for distributed computing."
+    },
+    {
+      "file": "factual__018.jsonl",
+      "prompt": "What is the difference between SQL and NoSQL databases?"
+    },
+    {
+      "file": "factual__019.jsonl",
+      "prompt": "Describe how a convolutional neural network detects features in images."
+    },
+    {
+      "file": "factual__020.jsonl",
+      "prompt": "Explain the difference between strong and weak consistency in distributed systems."
+    }
+  ],
+  "math": [
+    {
+      "file": "math__001.jsonl",
+      "prompt": "Solve: If f(x)=x^2+ax+b and f(1)=3, f(2)=8, find a+b."
+    },
+    {
+      "file": "math__002.jsonl",
+      "prompt": "Prove or disprove: every continuous function on [0,1] is Riemann integrable."
+    },
+    {
+      "file": "math__003.jsonl",
+      "prompt": "Compute the definite integral of x^3 ln(x) from 0 to 1."
+    },
+    {
+      "file": "math__004.jsonl",
+      "prompt": "A fair coin is tossed until two heads appear. What is the expected number of tosses?"
+    },
+    {
+      "file": "math__005.jsonl",
+      "prompt": "Explain why gradient descent can diverge; give a concrete 1D example."
+    },
+    {
+      "file": "math__006.jsonl",
+      "prompt": "Find the eigenvalues and eigenvectors of the matrix [[4, 2], [1, 3]]."
+    },
+    {
+      "file": "math__007.jsonl",
+      "prompt": "Show that the harmonic series diverges using the comparison test."
+    },
+    {
+      "file": "math__008.jsonl",
+      "prompt": "What is the probability that two randomly chosen integers are coprime?"
+    },
+    {
+      "file": "math__009.jsonl",
+      "prompt": "Derive the formula for the sum of squares: 1^2 + 2^2 + ... + n^2."
+    },
+    {
+      "file": "math__010.jsonl",
+      "prompt": "Prove that there are infinitely many prime numbers using contradiction."
+    },
+    {
+      "file": "math__011.jsonl",
+      "prompt": "Solve the differential equation dy/dx = y with initial condition y(0)=1."
+    },
+    {
+      "file": "math__012.jsonl",
+      "prompt": "Find the shortest path between two nodes in a weighted graph using Dijkstra's algorithm."
+    },
+    {
+      "file": "math__013.jsonl",
+      "prompt": "What is the maximum value of sin(x) + cos(x)? Prove it."
+    },
+    {
+      "file": "math__014.jsonl",
+      "prompt": "Compute the expected value of the minimum of two uniform random variables on [0,1]."
+    },
+    {
+      "file": "math__015.jsonl",
+      "prompt": "Show that the cardinality of real numbers is strictly greater than integers."
+    },
+    {
+      "file": "math__016.jsonl",
+      "prompt": "Solve the system: 2x + 3y = 7, x - y = 1 using matrix methods."
+    },
+    {
+      "file": "math__017.jsonl",
+      "prompt": "Prove the Cauchy-Schwarz inequality for vectors in R^n."
+    },
+    {
+      "file": "math__018.jsonl",
+      "prompt": "What is the variance of a binomial distribution with parameters n and p?"
+    },
+    {
+      "file": "math__019.jsonl",
+      "prompt": "Find the limit as n approaches infinity of (1 + 1/n)^n."
+    },
+    {
+      "file": "math__020.jsonl",
+      "prompt": "Explain why the Monty Hall problem has a 2/3 switching advantage."
+    }
+  ],
+  "story": [
+    {
+      "file": "story__001.jsonl",
+      "prompt": "Write a 200-word sci-fi scene where a router chooses 'experts' as characters."
+    },
+    {
+      "file": "story__002.jsonl",
+      "prompt": "Continue: 'The city ran on borrowed time, and the clocks knew it.'"
+    },
+    {
+      "file": "story__003.jsonl",
+      "prompt": "A detective interrogates an AI that speaks only in probabilities."
+    },
+    {
+      "file": "story__004.jsonl",
+      "prompt": "Write a short fable about specialization versus generalization."
+    },
+    {
+      "file": "story__005.jsonl",
+      "prompt": "A monk explains the concept of attention to a child using a river metaphor."
+    },
+    {
+      "file": "story__006.jsonl",
+      "prompt": "Describe a world where neural networks are grown like plants in gardens."
+    },
+    {
+      "file": "story__007.jsonl",
+      "prompt": "Write a conversation between two language models discussing consciousness."
+    },
+    {
+      "file": "story__008.jsonl",
+      "prompt": "A programmer discovers their code has started writing poetry at night."
+    },
+    {
+      "file": "story__009.jsonl",
+      "prompt": "Tell the story of the first artificial general intelligence waking up."
+    },
+    {
+      "file": "story__010.jsonl",
+      "prompt": "A librarian maintains a collection of books that never repeat the same story twice."
+    },
+    {
+      "file": "story__011.jsonl",
+      "prompt": "Write about a society where people's skills are literally swapped overnight."
+    },
+    {
+      "file": "story__012.jsonl",
+      "prompt": "A time traveler meets their past self and argues about free will."
+    },
+    {
+      "file": "story__013.jsonl",
+      "prompt": "Describe a city where every building is designed by a different AI architect."
+    },
+    {
+      "file": "story__014.jsonl",
+      "prompt": "Write about a machine that can predict exactly when someone will fall in love."
+    },
+    {
+      "file": "story__015.jsonl",
+      "prompt": "A forgotten robot maintains a museum of extinct human emotions."
+    },
+    {
+      "file": "story__016.jsonl",
+      "prompt": "Tell the story of a writer who can only create characters based on real people."
+    },
+    {
+      "file": "story__017.jsonl",
+      "prompt": "A ship's AI falls in love with a star during a thousand-year voyage."
+    },
+    {
+      "file": "story__018.jsonl",
+      "prompt": "Write about a world where dreams are broadcast on public television."
+    },
+    {
+      "file": "story__019.jsonl",
+      "prompt": "A chef creates dishes that taste like specific memories."
+    },
+    {
+      "file": "story__020.jsonl",
+      "prompt": "Describe a conversation between entropy and order personified."
+    }
+  ]
+}

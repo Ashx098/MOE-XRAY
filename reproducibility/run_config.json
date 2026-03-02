@@ -1,0 +1,41 @@
+{
+  "study_name": "Task-Conditioned Routing Signatures",
+  "date_frozen": "2026-03-02",
+  "model": {
+    "name": "OLMoE-1B-7B-0125-Instruct",
+    "quantization": "bnb4-nf4",
+    "num_layers": 16,
+    "num_experts": 64,
+    "top_k": 8
+  },
+  "data": {
+    "n_prompts": 80,
+    "categories": [
+      "code",
+      "factual",
+      "math",
+      "story"
+    ],
+    "prompts_per_category": 20,
+    "prompt_tokens_range": [
+      16,
+      16
+    ],
+    "generated_tokens": 32
+  },
+  "methods": {
+    "signature_dim": 1024,
+    "normalization": "per_layer_sum",
+    "similarity_metric": "cosine",
+    "classifier": "logistic_regression",
+    "cv_folds": 5
+  },
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    999
+  ],
+  "random_state": 42
+}

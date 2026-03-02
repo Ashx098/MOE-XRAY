@@ -1,0 +1,6 @@
+OLMoE-1B-7B-0125-Instruct
+Source: Hugging Face
+Quantization: bitsandbytes 4-bit NF4
+Layers: 16
+Experts per layer: 64
+Active experts (top-k): 8

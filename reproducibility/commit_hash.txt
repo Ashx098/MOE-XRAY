@@ -1,0 +1,3 @@
+# Not a git repository at time of freezing
+# Date frozen: 2026-03-02T01:58:46.681707
+# Code state: experiments complete, ready for paper

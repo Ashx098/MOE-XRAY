@@ -1,0 +1,33 @@
+{
+  "clustering": {
+    "within_category_similarity": 0.8435,
+    "within_category_std": 0.0879,
+    "across_category_similarity": 0.6225,
+    "across_category_std": 0.1687,
+    "cohens_d": 1.44,
+    "p_value": "p < 1e-6"
+  },
+  "baseline_validation": {
+    "load_balancing_baseline": 0.7665,
+    "within_vs_lb": "+6.87 sigma",
+    "across_vs_lb": "-12.85 sigma",
+    "clean_separation": true
+  },
+  "classifier": {
+    "accuracy": 0.925,
+    "std": 0.0612,
+    "macro_f1": 0.93,
+    "random_baseline": 0.25,
+    "improvement_percent": 270,
+    "label_shuffle_accuracy": 0.2125,
+    "seed_variation_mean": 0.93,
+    "seed_variation_std": 0.0127,
+    "confusion_matrix": [[18, 1, 1, 0], [1, 19, 0, 0], [1, 1, 17, 1], [0, 0, 0, 20]]
+  },
+  "sanity_checks": {
+    "label_shuffle_collapse": true,
+    "seed_stability": true,
+    "no_data_leakage": true,
+    "balanced_classes": true
+  }
+}
