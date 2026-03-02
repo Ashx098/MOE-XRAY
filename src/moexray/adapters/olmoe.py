@@ -1,0 +1,26 @@
+"""OLMoE adapter: router module discovery and hooking."""
+
+from .base import MoEAdapter
+
+
+class OLMoEAdapter(MoEAdapter):
+    """Adapter for allenai/OLMoE-1B-7B models."""
+
+    @property
+    def num_layers(self) -> int: ...
+
+    @property
+    def num_experts(self) -> int: ...
+
+    @property
+    def top_k(self) -> int: ...
+
+    def load_model(self, model_name: str, device: str, dtype: str): ...
+
+    def install_hooks(self, model): ...
+
+    def remove_hooks(self) -> None: ...
+
+    def get_events(self): ...
+
+    def get_trace_meta(self, model_name: str, prompt: str, seed: int, **gen_params): ...
