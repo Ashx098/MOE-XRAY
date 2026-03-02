@@ -1,0 +1,1 @@
+Compute the expected value of the minimum of two uniform random variables on [0,1].

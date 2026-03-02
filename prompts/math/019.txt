@@ -1,0 +1,1 @@
+Find the limit as n approaches infinity of (1 + 1/n)^n.

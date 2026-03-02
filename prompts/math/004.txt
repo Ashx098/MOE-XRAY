@@ -1,0 +1,1 @@
+A fair coin is tossed until two heads appear. What is the expected number of tosses?

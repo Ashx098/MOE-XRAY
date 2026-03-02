@@ -1,0 +1,1 @@
+Explain why the Monty Hall problem has a 2/3 switching advantage.

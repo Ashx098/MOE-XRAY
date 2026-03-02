@@ -1,0 +1,1 @@
+Explain how git stores and versions files internally.

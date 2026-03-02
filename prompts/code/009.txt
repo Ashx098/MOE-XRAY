@@ -1,0 +1,1 @@
+Implement a trie data structure with insert, search, and startsWith methods.

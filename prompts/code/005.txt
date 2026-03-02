@@ -1,0 +1,1 @@
+Write SQL to find the 3rd highest salary per department.

@@ -1,0 +1,1 @@
+Write a function to detect if a linked list has a cycle using O(1) space.

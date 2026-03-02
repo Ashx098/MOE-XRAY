@@ -1,0 +1,1 @@
+A librarian maintains a collection of books that never repeat the same story twice.

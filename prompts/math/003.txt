@@ -1,0 +1,1 @@
+Compute the definite integral of x^3 ln(x) from 0 to 1.

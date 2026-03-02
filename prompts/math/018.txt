@@ -1,0 +1,1 @@
+What is the variance of a binomial distribution with parameters n and p?

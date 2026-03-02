@@ -1,0 +1,1 @@
+Design a URL shortener service. Discuss hash collisions and scalability.

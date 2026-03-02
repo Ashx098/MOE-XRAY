@@ -1,0 +1,1 @@
+Explain how a blockchain maintains consensus without a central authority.

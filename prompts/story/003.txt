@@ -1,0 +1,1 @@
+A detective interrogates an AI that speaks only in probabilities.

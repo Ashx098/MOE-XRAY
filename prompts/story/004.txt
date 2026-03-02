@@ -1,0 +1,1 @@
+Write a short fable about specialization versus generalization.
