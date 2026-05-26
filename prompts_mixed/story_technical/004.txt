@@ -1,0 +1,1 @@
+ARCHITECTURE: Story structure follows Freytag's pyramid. Component 1: Exposition (introduce town). Component 2: Rising action (mystery unfolds). Component 3: Climax (confrontation). Output the full pipeline.

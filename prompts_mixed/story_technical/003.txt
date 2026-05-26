@@ -1,0 +1,1 @@
+TASK: Generate fiction. INPUT: Setting = abandoned lighthouse. CHARACTERS: [old_keeper, young_visitor]. CONSTRAINT: Atmospheric tension > 0.7. Format: prose with technical foreshadowing.

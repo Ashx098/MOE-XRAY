@@ -1,0 +1,1 @@
+A librarian had thousands of books. When someone asked for 'dragon', she needed to find all matching titles. Describe how she would search efficiently through her catalog.

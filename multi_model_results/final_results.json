@@ -1,0 +1,362 @@
+{
+  "OLMoE-1B-7B": {
+    "model_name": "OLMoE-1B-7B-0125-Instruct",
+    "num_layers": 16,
+    "num_experts": 64,
+    "top_k": 8,
+    "num_traces": 80,
+    "within_category": {
+      "mean": 0.8423018128495633,
+      "std": 0.09073540189004814
+    },
+    "across_category": {
+      "mean": 0.6145697469519261,
+      "std": 0.1734871908006596
+    },
+    "separation_gap": 0.2277,
+    "effect_size_cohens_d": 1.64,
+    "classification_accuracy": 0.8875
+  },
+  "Qwen3.6-35B-A3B-FP8": {
+    "model_name": "Qwen3.6-35B-A3B-FP8",
+    "num_layers": 40,
+    "num_experts": 256,
+    "top_k": 8,
+    "total_params": "35B",
+    "active_params": "3B",
+    "num_traces": 20,
+    "traces_per_category": {
+      "code": 5,
+      "math": 5,
+      "story": 5,
+      "factual": 5
+    },
+    "similarity_matrix": {
+      "code": {
+        "code": {
+          "mean": 0.6806,
+          "std": 0.0271
+        },
+        "math": {
+          "mean": 0.5817,
+          "std": 0.0298
+        },
+        "story": {
+          "mean": 0.0743,
+          "std": 0.0044
+        },
+        "factual": {
+          "mean": 0.0784,
+          "std": 0.0038
+        }
+      },
+      "math": {
+        "code": {
+          "mean": 0.5817,
+          "std": 0.0298
+        },
+        "math": {
+          "mean": 0.6565,
+          "std": 0.0299
+        },
+        "story": {
+          "mean": 0.0757,
+          "std": 0.0042
+        },
+        "factual": {
+          "mean": 0.0789,
+          "std": 0.0035
+        }
+      },
+      "story": {
+        "code": {
+          "mean": 0.0743,
+          "std": 0.0044
+        },
+        "math": {
+          "mean": 0.0757,
+          "std": 0.0042
+        },
+        "story": {
+          "mean": 0.7024,
+          "std": 0.0292
+        },
+        "factual": {
+          "mean": 0.5855,
+          "std": 0.0207
+        }
+      },
+      "factual": {
+        "code": {
+          "mean": 0.0784,
+          "std": 0.0038
+        },
+        "math": {
+          "mean": 0.0789,
+          "std": 0.0035
+        },
+        "story": {
+          "mean": 0.5855,
+          "std": 0.0207
+        },
+        "factual": {
+          "mean": 0.6563,
+          "std": 0.0153
+        }
+      }
+    },
+    "within_category": {
+      "mean": 0.674,
+      "std": 0.0323
+    },
+    "across_category": {
+      "mean": 0.2457,
+      "std": 0.2394
+    },
+    "separation_gap": 0.4282,
+    "effect_size_cohens_d": 2.0,
+    "classification_accuracy": 1.0,
+    "confusion_matrix": {
+      "code": {
+        "code": 5
+      },
+      "factual": {
+        "factual": 5
+      },
+      "math": {
+        "math": 5
+      },
+      "story": {
+        "story": 5
+      }
+    }
+  },
+  "Nemotron-3-Nano-Omni-30B": {
+    "model_name": "Nemotron-3-Nano-Omni-30B",
+    "num_layers": 52,
+    "num_experts": 128,
+    "top_k": 6,
+    "total_params": "30B",
+    "active_params": "3B",
+    "num_traces": 20,
+    "traces_per_category": {
+      "code": 5,
+      "math": 5,
+      "story": 5,
+      "factual": 5
+    },
+    "similarity_matrix": {
+      "code": {
+        "code": {
+          "mean": 0.7864,
+          "std": 0.0106
+        },
+        "math": {
+          "mean": 0.6819,
+          "std": 0.0108
+        },
+        "story": {
+          "mean": 0.0907,
+          "std": 0.0034
+        },
+        "factual": {
+          "mean": 0.0965,
+          "std": 0.0035
+        }
+      },
+      "math": {
+        "code": {
+          "mean": 0.6819,
+          "std": 0.0108
+        },
+        "math": {
+          "mean": 0.7891,
+          "std": 0.0082
+        },
+        "story": {
+          "mean": 0.0928,
+          "std": 0.0046
+        },
+        "factual": {
+          "mean": 0.0972,
+          "std": 0.003
+        }
+      },
+      "story": {
+        "code": {
+          "mean": 0.0907,
+          "std": 0.0034
+        },
+        "math": {
+          "mean": 0.0928,
+          "std": 0.0046
+        },
+        "story": {
+          "mean": 0.7776,
+          "std": 0.0182
+        },
+        "factual": {
+          "mean": 0.6646,
+          "std": 0.0213
+        }
+      },
+      "factual": {
+        "code": {
+          "mean": 0.0965,
+          "std": 0.0035
+        },
+        "math": {
+          "mean": 0.0972,
+          "std": 0.003
+        },
+        "story": {
+          "mean": 0.6646,
+          "std": 0.0213
+        },
+        "factual": {
+          "mean": 0.7499,
+          "std": 0.0211
+        }
+      }
+    },
+    "within_category": {
+      "mean": 0.7757,
+      "std": 0.0219
+    },
+    "across_category": {
+      "mean": 0.2873,
+      "std": 0.2732
+    },
+    "separation_gap": 0.4885,
+    "effect_size_cohens_d": 2.0,
+    "classification_accuracy": 1.0,
+    "confusion_matrix": {
+      "code": {
+        "code": 5
+      },
+      "factual": {
+        "factual": 5
+      },
+      "math": {
+        "math": 5
+      },
+      "story": {
+        "story": 5
+      }
+    }
+  },
+  "Gemma-4-26B-A4B-NVFP4": {
+    "model_name": "Gemma-4-26B-A4B-NVFP4",
+    "num_layers": 30,
+    "num_experts": 128,
+    "top_k": 8,
+    "total_params": "26B",
+    "active_params": "4B",
+    "num_traces": 20,
+    "traces_per_category": {
+      "code": 5,
+      "math": 5,
+      "story": 5,
+      "factual": 5
+    },
+    "similarity_matrix": {
+      "code": {
+        "code": {
+          "mean": 0.826,
+          "std": 0.017
+        },
+        "math": {
+          "mean": 0.7146,
+          "std": 0.019
+        },
+        "story": {
+          "mean": 0.0971,
+          "std": 0.0045
+        },
+        "factual": {
+          "mean": 0.1009,
+          "std": 0.0058
+        }
+      },
+      "math": {
+        "code": {
+          "mean": 0.7146,
+          "std": 0.019
+        },
+        "math": {
+          "mean": 0.8162,
+          "std": 0.0243
+        },
+        "story": {
+          "mean": 0.0995,
+          "std": 0.0038
+        },
+        "factual": {
+          "mean": 0.1039,
+          "std": 0.0049
+        }
+      },
+      "story": {
+        "code": {
+          "mean": 0.0971,
+          "std": 0.0045
+        },
+        "math": {
+          "mean": 0.0995,
+          "std": 0.0038
+        },
+        "story": {
+          "mean": 0.8207,
+          "std": 0.0072
+        },
+        "factual": {
+          "mean": 0.7056,
+          "std": 0.017
+        }
+      },
+      "factual": {
+        "code": {
+          "mean": 0.1009,
+          "std": 0.0058
+        },
+        "math": {
+          "mean": 0.1039,
+          "std": 0.0049
+        },
+        "story": {
+          "mean": 0.7056,
+          "std": 0.017
+        },
+        "factual": {
+          "mean": 0.7946,
+          "std": 0.0288
+        }
+      }
+    },
+    "within_category": {
+      "mean": 0.8144,
+      "std": 0.0242
+    },
+    "across_category": {
+      "mean": 0.3036,
+      "std": 0.2877
+    },
+    "separation_gap": 0.5108,
+    "effect_size_cohens_d": 1.99,
+    "classification_accuracy": 1.0,
+    "confusion_matrix": {
+      "code": {
+        "code": 5
+      },
+      "factual": {
+        "factual": 5
+      },
+      "math": {
+        "math": 5
+      },
+      "story": {
+        "story": 5
+      }
+    }
+  }
+}

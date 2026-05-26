@@ -1,0 +1,78 @@
+{
+  "results": [
+    {
+      "mixed": "code_narrative",
+      "task_intent": "code",
+      "surface_style": "story",
+      "best_match": "math",
+      "best_sim": 0.8193295501260425,
+      "task_sim": 0.7644879934458645,
+      "style_sim": 0.7221877144408537,
+      "task_advantage": 0.042300279005010766,
+      "follows_task": true,
+      "all_sims": {
+        "code": 0.7644879934458645,
+        "factual": 0.8135418648702316,
+        "math": 0.8193295501260425,
+        "story": 0.7221877144408537
+      }
+    },
+    {
+      "mixed": "factual_poetic",
+      "task_intent": "factual",
+      "surface_style": "story",
+      "best_match": "story",
+      "best_sim": 0.7722452850333568,
+      "task_sim": 0.6011071832729078,
+      "style_sim": 0.7722452850333568,
+      "task_advantage": -0.17113810176044897,
+      "follows_task": false,
+      "all_sims": {
+        "code": 0.45962809153510376,
+        "factual": 0.6011071832729078,
+        "math": 0.6103757066825081,
+        "story": 0.7722452850333568
+      }
+    },
+    {
+      "mixed": "math_story",
+      "task_intent": "math",
+      "surface_style": "story",
+      "best_match": "math",
+      "best_sim": 0.7818283380375958,
+      "task_sim": 0.7818283380375958,
+      "style_sim": 0.7303226300563901,
+      "task_advantage": 0.051505707981205684,
+      "follows_task": true,
+      "all_sims": {
+        "code": 0.6288631491233441,
+        "factual": 0.6563305817460956,
+        "math": 0.7818283380375958,
+        "story": 0.7303226300563901
+      }
+    },
+    {
+      "mixed": "story_technical",
+      "task_intent": "story",
+      "surface_style": "code",
+      "best_match": "story",
+      "best_sim": 0.82535615142623,
+      "task_sim": 0.82535615142623,
+      "style_sim": 0.6129903473166033,
+      "task_advantage": 0.2123658041096267,
+      "follows_task": true,
+      "all_sims": {
+        "code": 0.6129903473166033,
+        "factual": 0.6663336149524219,
+        "math": 0.6236526860347309,
+        "story": 0.82535615142623
+      }
+    }
+  ],
+  "summary": {
+    "task_wins": 3,
+    "style_wins": 1,
+    "avg_task_advantage": 0.03375842233384854,
+    "conclusion": "task_intent"
+  }
+}

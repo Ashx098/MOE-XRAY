@@ -1,0 +1,141 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>MoE Routing Analysis Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 40px; }
+            h1 { color: #333; }
+            h2 { color: #666; margin-top: 30px; }
+            table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+            th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+            th { background-color: #4CAF50; color: white; }
+            tr:nth-child(even) { background-color: #f2f2f2; }
+            .highlight { background-color: #ffeb3b; padding: 2px 5px; }
+            .metric { font-size: 1.2em; font-weight: bold; }
+        </style>
+    </head>
+    <body>
+        <h1>MoE Routing Signature Analysis</h1>
+        
+        <h2>Summary Statistics</h2>
+        <table>
+            <tr>
+                <th>Metric</th>
+                <th>Within-Category</th>
+                <th>Across-Category</th>
+                <th>Difference</th>
+            </tr>
+            <tr>
+                <td>Mean Similarity</td>
+                <td class="metric">0.8423</td>
+                <td class="metric">0.6146</td>
+                <td class="highlight">0.2277</td>
+            </tr>
+            <tr>
+                <td>Std Dev</td>
+                <td>0.0907</td>
+                <td>0.1735</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td>Median</td>
+                <td>0.8571</td>
+                <td>0.6210</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td>Sample Size</td>
+                <td>760</td>
+                <td>2400</td>
+                <td>-</td>
+            </tr>
+        </table>
+        
+        <h2>Hypothesis Tests</h2>
+        <table>
+            <tr>
+                <th>Test</th>
+                <th>Statistic</th>
+                <th>P-Value</th>
+                <th>Significant (α=0.05)</th>
+            </tr>
+            <tr>
+                <td>T-Test</td>
+                <td>34.7046</td>
+                <td>0.000000</td>
+                <td>✓ YES</td>
+            </tr>
+            <tr>
+                <td>Permutation Test</td>
+                <td>-</td>
+                <td>0.000000</td>
+                <td>✓ YES</td>
+            </tr>
+            <tr>
+                <td>Effect Size (Cohen's d)</td>
+                <td colspan="3" class="metric">1.4445</td>
+            </tr>
+        </table>
+        
+        <h2>Interpretation</h2>
+        <p>
+            <strong>Cohen's d = 1.4445:</strong>
+            Large effect (d > 0.8)
+        </p>
+        <p>
+            The routing signatures show 
+            <strong>significant clustering by category</strong>.
+            This suggests that semantic category affects routing patterns.
+        </p>
+        
+        <h2>Categories Analyzed</h2>
+        <ul>
+            <li>math</li><li>story</li><li>factual</li><li>code</li>
+        </ul>
+        
+        <h2>Visualizations</h2>
+        <p>See attached files:</p>
+        <ul>
+            <li><a href="similarity_heatmap.html">Similarity Heatmap (interactive)</a></li>
+            <li><a href="similarity_heatmap.png">Similarity Heatmap (PNG)</a></li>
+            <li><a href="stats.json">Raw Statistics (JSON)</a></li>
+        </ul>
+        
+        <h2>Methodology Notes</h2>
+        <p>
+            <strong>Routing Signature:</strong> 1024-dimensional vector (16 layers × 64 experts) representing
+            expert usage frequencies. Normalized to unit L2 norm.
+        </p>
+        <p>
+            <strong>Similarity Metric:</strong> Cosine similarity between signatures.
+            1.0 = identical routing patterns, 0.0 = orthogonal patterns.
+        </p>
+        <p>
+            <strong>Within vs Across:</strong> Within-category similarities compare prompts in the same
+            category (e.g., code vs code). Across-category similarities compare different categories
+            (e.g., code vs math).
+        </p>
+        <p>
+            <strong>Statistical Tests:</strong> T-test compares means of within/across distributions.
+            Permutation test (1000 iterations) provides non-parametric p-value.
+            Cohen's d measures effect size (practical significance).
+        </p>
+        
+        <h2>Limitations</h2>
+        <p>
+            1. <strong>Correlation ≠ Causation:</strong> Clustering does not prove experts "handle" specific tasks.
+               Could be due to load balancing, token frequency, or initialization.
+        </p>
+        <p>
+            2. <strong>Top-k Only:</strong> Analysis uses only top-8 experts per token, not full 64-way distribution.
+        </p>
+        <p>
+            3. <strong>Single Model:</strong> Results specific to OLMoE-1B-7B with 4-bit quantization.
+        </p>
+        <p>
+            4. <strong>Prompt Variance:</strong> Small sample size (8 traces) limits statistical power.
+        </p>
+    </body>
+    </html>
+    

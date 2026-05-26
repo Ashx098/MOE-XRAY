@@ -108,3 +108,37 @@ temp/
 
 # Images and issues
 images-issues/
+image-issues/
+
+# Scratch trace directories (development/testing)
+traces_2test/
+traces_8test/
+traces_test/
+traces_validation/
+trace.jsonl
+trace-test.jsonl
+
+# Scratch reports (development/testing)
+reports_2test/
+reports_8test/
+
+# Root-level one-off scripts (not integrated into package)
+/*_moe_adapter.py
+/*_moe_tracer.py
+/multi_model_pipeline.py
+/multi_model_analysis.py
+/final_analysis_fixed.py
+/full_analysis.py
+/test_qwen_config.py
+/test_stratified.py
+
+# Root-level derived data/artifacts (regeneratable from traces)
+/RESULTS_SCALED_ANALYSIS.json
+/multi_model_summary.json
+/baseline_validation.json
+/classifier_results.json
+/health.json
+
+# Stub/placeholder files (non-functional)
+src/moexray/core/utils.py
+src/moexray/viz/plots.py

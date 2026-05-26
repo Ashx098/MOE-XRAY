@@ -1,0 +1,1 @@
+SPECIFICATION: A protagonist entity {name: Alice, state: lost} must navigate a forest environment. Implement narrative flow with emotional state transitions. Output: story of discovery.

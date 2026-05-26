@@ -1,0 +1,6301 @@
+{
+  "summary": {
+    "num_traces": 80,
+    "traces_with_collapse": 0,
+    "traces_with_dead_experts": 0,
+    "mean_gini": 0.1555265761302563,
+    "std_gini": 0.02717371892213912,
+    "mean_entropy": 5.245954150138696,
+    "std_entropy": 0.2097272411474434,
+    "mean_stability": 0.0,
+    "std_stability": 0.0,
+    "total_alerts": 122,
+    "critical_alerts": 0,
+    "warning_alerts": 80
+  },
+  "per_trace": [
+    {
+      "trace_id": "code__001",
+      "timestamp": "2026-03-02T00:01:50.837366",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19189453125
+      },
+      "load_balance": {
+        "gini_coefficient": 0.156634521484375,
+        "num_underutilized": 5,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          49,
+          50,
+          51,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.187639207100128,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.864606534516688,
+        "per_layer": [
+          5.596859641221342,
+          5.442901492003718,
+          5.307625397765506,
+          5.326558729071166,
+          5.121451767130763,
+          4.964708817212426,
+          4.890361029212673,
+          5.124663738263651,
+          5.389260816709176,
+          5.335361113909847,
+          5.568337315076792,
+          5.12181660346566,
+          5.046416362221841,
+          4.914839406306408,
+          4.939652947343229,
+          4.911412136687848
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 80
+      },
+      "tokens": {
+        "total": 80,
+        "prompt": 16,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "80 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 80
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__002",
+      "timestamp": "2026-03-02T00:01:50.851733",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.20442708333333334
+      },
+      "load_balance": {
+        "gini_coefficient": 0.18161446707589285,
+        "num_underutilized": 7,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          14,
+          22,
+          26,
+          49,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.974656460651743,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8291094101086238,
+        "per_layer": [
+          5.54390950920105,
+          5.4500065911541276,
+          5.171479152812628,
+          5.214507556567301,
+          4.946955208477696,
+          4.792998600955504,
+          4.721594202547328,
+          4.897778176823352,
+          4.9717092286110685,
+          4.776263131937784,
+          5.149282586118018,
+          4.891314710781615,
+          4.792448268932544,
+          4.627441635419549,
+          4.839710514464963,
+          4.807104295623364
+        ],
+        "anomalies": [
+          {
+            "layer": 0,
+            "entropy": 5.54390950920105,
+            "z_score": 2.24705304303285,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 84
+      },
+      "tokens": {
+        "total": 84,
+        "prompt": 20,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 0 has high entropy (z=2.25)",
+          "details": {
+            "layer": 0,
+            "entropy": 5.54390950920105,
+            "z_score": 2.24705304303285,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "84 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 84
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__003",
+      "timestamp": "2026-03-02T00:01:50.865820",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.21379573170731708
+      },
+      "load_balance": {
+        "gini_coefficient": 0.20564083936737804,
+        "num_underutilized": 11,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          12,
+          14,
+          22,
+          26,
+          28,
+          41,
+          48,
+          49,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.832745955572073,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8054576592620122,
+        "per_layer": [
+          5.516337030209365,
+          5.444816735363404,
+          5.279803005735512,
+          5.276313392839684,
+          4.74590994055865,
+          4.639860557952501,
+          4.793892900508088,
+          4.63194239413945,
+          4.762585121995716,
+          4.656682012885417,
+          4.976591342910846,
+          4.621456337753734,
+          4.514336449278137,
+          4.3159510237497445,
+          4.550492739822043,
+          4.596964303450881
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 82
+      },
+      "tokens": {
+        "total": 82,
+        "prompt": 18,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "82 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 82
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__004",
+      "timestamp": "2026-03-02T00:01:50.879252",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1939453125
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1628021240234375,
+        "num_underutilized": 7,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          7,
+          10,
+          26,
+          37,
+          49,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.123840816323253,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8539734693872089,
+        "per_layer": [
+          5.467572912084682,
+          5.464714259522321,
+          5.229617578368472,
+          5.346957701767518,
+          5.0462353405554685,
+          4.994760644920382,
+          4.864211869887251,
+          5.134113636727016,
+          5.14665883489872,
+          5.1586124463774325,
+          5.491433232097751,
+          5.081534159098162,
+          5.034438881551132,
+          4.777408573936285,
+          4.863996537596479,
+          4.879186451782962
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 80
+      },
+      "tokens": {
+        "total": 80,
+        "prompt": 16,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "80 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 80
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__005",
+      "timestamp": "2026-03-02T00:01:50.891979",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.20929276315789475
+      },
+      "load_balance": {
+        "gini_coefficient": 0.19708251953125,
+        "num_underutilized": 11,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          12,
+          14,
+          20,
+          22,
+          26,
+          28,
+          33,
+          41,
+          49,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.842904018139091,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8071506696898485,
+        "per_layer": [
+          5.3994577511613,
+          5.267772401739024,
+          5.029902229062569,
+          4.9281101212589205,
+          4.901310144385026,
+          4.590650726541475,
+          4.523412822839705,
+          4.546935197943509,
+          4.616423034061252,
+          4.668201086420744,
+          5.026108381863048,
+          4.657765465037329,
+          4.77148453299166,
+          4.709873813889463,
+          4.95489767336289,
+          4.894158907667536
+        ],
+        "anomalies": [
+          {
+            "layer": 0,
+            "entropy": 5.3994577511613,
+            "z_score": 2.2524614079411953,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 76
+      },
+      "tokens": {
+        "total": 76,
+        "prompt": 12,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 0 has high entropy (z=2.25)",
+          "details": {
+            "layer": 0,
+            "entropy": 5.3994577511613,
+            "z_score": 2.2524614079411953,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "76 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 76
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__006",
+      "timestamp": "2026-03-02T00:01:50.905874",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.21122685185185186
+      },
+      "load_balance": {
+        "gini_coefficient": 0.18849163290895063,
+        "num_underutilized": 8,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          14,
+          22,
+          26,
+          28,
+          41,
+          49,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.974711208254824,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8291185347091373,
+        "per_layer": [
+          5.468431823658613,
+          5.366428343886309,
+          5.2908787474905,
+          5.276568012279652,
+          4.889535461721219,
+          4.784683675981633,
+          4.753180024062058,
+          4.784077057898098,
+          4.951469106192239,
+          4.795161599602856,
+          5.2104456159990065,
+          4.868497971569848,
+          4.784307218294136,
+          4.629165120315262,
+          4.839144534733796,
+          4.903405018391956
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 81
+      },
+      "tokens": {
+        "total": 81,
+        "prompt": 17,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "81 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 81
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__007",
+      "timestamp": "2026-03-02T00:01:50.919165",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.2075320512820513
+      },
+      "load_balance": {
+        "gini_coefficient": 0.19663023337339744,
+        "num_underutilized": 10,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          14,
+          20,
+          26,
+          32,
+          34,
+          37,
+          49,
+          50,
+          57
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.829636291094019,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8049393818490032,
+        "per_layer": [
+          5.357597686702007,
+          5.4255765882734455,
+          5.109028893017932,
+          5.12749801675651,
+          4.78230918030037,
+          4.537355883778943,
+          4.763333557733441,
+          4.61505734860198,
+          4.85526588292268,
+          4.765261397917948,
+          4.9285825066256725,
+          4.624204839120026,
+          4.6278296765972,
+          4.380695936905198,
+          4.6437333293260865,
+          4.730849932924864
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.4255765882734455,
+            "z_score": 2.1051889776368853,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 78
+      },
+      "tokens": {
+        "total": 78,
+        "prompt": 14,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.11)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.4255765882734455,
+            "z_score": 2.1051889776368853,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "78 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 78
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__008",
+      "timestamp": "2026-03-02T00:01:50.931986",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.208984375
+      },
+      "load_balance": {
+        "gini_coefficient": 0.19325657894736842,
+        "num_underutilized": 10,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          7,
+          10,
+          20,
+          26,
+          28,
+          32,
+          49,
+          50,
+          53,
+          57
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.93230939334976,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8220515655582933,
+        "per_layer": [
+          5.445291412821846,
+          5.377974985974455,
+          5.1780683125602875,
+          5.177861689466287,
+          4.832299803836599,
+          4.633694482791434,
+          4.7869056852458565,
+          4.793681835022213,
+          4.977110930112005,
+          4.837882421373643,
+          5.193808084806846,
+          4.7500978642562,
+          4.7677055653099725,
+          4.55180176683453,
+          4.745275145839212,
+          4.867490307344785
+        ],
+        "anomalies": [
+          {
+            "layer": 0,
+            "entropy": 5.445291412821846,
+            "z_score": 2.0067198157331663,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 76
+      },
+      "tokens": {
+        "total": 76,
+        "prompt": 12,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 0 has high entropy (z=2.01)",
+          "details": {
+            "layer": 0,
+            "entropy": 5.445291412821846,
+            "z_score": 2.0067198157331663,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "76 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 76
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__009",
+      "timestamp": "2026-03-02T00:01:50.945655",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1941550925925926
+      },
+      "load_balance": {
+        "gini_coefficient": 0.16150354456018517,
+        "num_underutilized": 6,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          26,
+          37,
+          49,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.164390390585977,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8607317317643295,
+        "per_layer": [
+          5.5802436008137635,
+          5.552589517235022,
+          5.358864881941581,
+          5.368001242496711,
+          5.05391473289778,
+          4.89771974889938,
+          5.06622453918045,
+          5.135406598262925,
+          5.293938584187212,
+          5.217664281314217,
+          5.550890434811253,
+          5.0596239376311,
+          4.933642288344187,
+          4.7085222409222895,
+          4.837174571102632,
+          5.015825049335122
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 81
+      },
+      "tokens": {
+        "total": 81,
+        "prompt": 17,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "81 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 81
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__010",
+      "timestamp": "2026-03-02T00:01:50.959628",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19888930722891565
+      },
+      "load_balance": {
+        "gini_coefficient": 0.16308299604668675,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          49,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.196340549284663,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8660567582141105,
+        "per_layer": [
+          5.560285073638027,
+          5.488409817911869,
+          5.389019822945256,
+          5.4683030758915105,
+          5.106980521014749,
+          4.991275435389075,
+          5.090934371915268,
+          5.189436567979029,
+          5.283209914833774,
+          5.21421724453614,
+          5.411976213555205,
+          5.065509322116329,
+          5.019763430486351,
+          4.774989169430064,
+          4.9739772712508845,
+          5.113161535661074
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 83
+      },
+      "tokens": {
+        "total": 83,
+        "prompt": 19,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "83 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 83
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__011",
+      "timestamp": "2026-03-02T00:01:50.972433",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19644325657894737
+      },
+      "load_balance": {
+        "gini_coefficient": 0.17926346628289475,
+        "num_underutilized": 7,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9,
+          12,
+          26,
+          39,
+          49,
+          51,
+          60
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.154099524347291,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8590165873912152,
+        "per_layer": [
+          5.5099821163982705,
+          5.508851550306376,
+          5.227627221029342,
+          5.333017990811789,
+          5.090204129884437,
+          4.999974010233956,
+          4.866496733415412,
+          5.090098654975177,
+          5.2905095333365715,
+          5.308566877719711,
+          5.5406458084968815,
+          5.058025838652057,
+          5.028172198891317,
+          4.860138484068393,
+          4.859640745041097,
+          4.893640496295881
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 76
+      },
+      "tokens": {
+        "total": 76,
+        "prompt": 12,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "76 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 76
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__012",
+      "timestamp": "2026-03-02T00:01:50.985995",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.20361328125
+      },
+      "load_balance": {
+        "gini_coefficient": 0.173779296875,
+        "num_underutilized": 4,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          14,
+          26,
+          49,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.086203091904553,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8477005153174254,
+        "per_layer": [
+          5.560334730600528,
+          5.542101380499455,
+          5.327460559053035,
+          5.329346019792882,
+          5.074683310983374,
+          4.813761030429045,
+          4.961500460798466,
+          5.089627345409675,
+          5.09838325460406,
+          5.019537763286494,
+          5.307814842576008,
+          4.898999930031297,
+          4.935295265634754,
+          4.684966085714418,
+          4.83265850781416,
+          4.9027789832451845
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 80
+      },
+      "tokens": {
+        "total": 80,
+        "prompt": 16,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "80 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 80
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__013",
+      "timestamp": "2026-03-02T00:01:50.999531",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.208299512987013
+      },
+      "load_balance": {
+        "gini_coefficient": 0.18811193689123376,
+        "num_underutilized": 7,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          14,
+          22,
+          26,
+          28,
+          49,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.938223538439396,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.823037256406566,
+        "per_layer": [
+          5.4741384458594755,
+          5.481169868791095,
+          5.2980327251379995,
+          5.209723910228917,
+          4.866844993176091,
+          4.639732787620303,
+          4.806231329096528,
+          4.727732286221263,
+          4.8703515996849465,
+          4.693124069073835,
+          5.101758787475365,
+          4.78182151227668,
+          4.762784872212513,
+          4.557591979320074,
+          4.846323511814756,
+          4.894213937040507
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 77
+      },
+      "tokens": {
+        "total": 77,
+        "prompt": 13,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "77 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 77
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__014",
+      "timestamp": "2026-03-02T00:01:51.013001",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18156645569620253
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1402232496044304,
+        "num_underutilized": 5,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9,
+          10,
+          49,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.269181001663577,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8781968336105962,
+        "per_layer": [
+          5.620077273652737,
+          5.441053275903244,
+          5.295278427428252,
+          5.361244568319269,
+          5.098066904386551,
+          5.076845233192593,
+          5.0310365030754,
+          5.160834572820133,
+          5.329749281281602,
+          5.351508270658088,
+          5.5691265454825,
+          5.285031695467253,
+          5.14766414734911,
+          5.071703329760242,
+          5.286901335166297,
+          5.180774662673975
+        ],
+        "anomalies": [
+          {
+            "layer": 0,
+            "entropy": 5.620077273652737,
+            "z_score": 2.0714822292477195,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 79
+      },
+      "tokens": {
+        "total": 79,
+        "prompt": 15,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 0 has high entropy (z=2.07)",
+          "details": {
+            "layer": 0,
+            "entropy": 5.620077273652737,
+            "z_score": 2.0714822292477195,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "79 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 79
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__015",
+      "timestamp": "2026-03-02T00:01:51.026892",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.21255716463414634
+      },
+      "load_balance": {
+        "gini_coefficient": 0.2022973037347561,
+        "num_underutilized": 7,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          14,
+          22,
+          26,
+          49,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.877133540495266,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8128555900825444,
+        "per_layer": [
+          5.500737678523718,
+          5.447091083396164,
+          5.213457406203078,
+          5.311334641803326,
+          4.816073392079195,
+          4.725840988873048,
+          4.777934460539263,
+          4.705556367662237,
+          4.928444872286719,
+          4.709221391901848,
+          4.952731847399257,
+          4.670903180329033,
+          4.546074528839472,
+          4.435350960317287,
+          4.635282270609273,
+          4.658101577161328
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 82
+      },
+      "tokens": {
+        "total": 82,
+        "prompt": 18,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "82 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 82
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__016",
+      "timestamp": "2026-03-02T00:01:51.039878",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.2086038961038961
+      },
+      "load_balance": {
+        "gini_coefficient": 0.19764927455357142,
+        "num_underutilized": 12,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9,
+          10,
+          14,
+          20,
+          22,
+          26,
+          28,
+          32,
+          49,
+          50,
+          53,
+          57
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.9182713458584875,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8197118909764146,
+        "per_layer": [
+          5.491056172895641,
+          5.402698368393428,
+          5.176425642411575,
+          5.232902173674719,
+          4.8067974270809195,
+          4.619788550855468,
+          4.815007196764405,
+          4.859741441339057,
+          4.941526805304084,
+          4.796038339781606,
+          5.129200426680286,
+          4.753551400856797,
+          4.705441848588239,
+          4.446718126133117,
+          4.667979073345126,
+          4.8474685396313335
+        ],
+        "anomalies": [
+          {
+            "layer": 0,
+            "entropy": 5.491056172895641,
+            "z_score": 2.035929424761601,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 77
+      },
+      "tokens": {
+        "total": 77,
+        "prompt": 13,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 0 has high entropy (z=2.04)",
+          "details": {
+            "layer": 0,
+            "entropy": 5.491056172895641,
+            "z_score": 2.035929424761601,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "77 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 77
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__017",
+      "timestamp": "2026-03-02T00:01:51.053185",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19590585443037975
+      },
+      "load_balance": {
+        "gini_coefficient": 0.17244363132911392,
+        "num_underutilized": 9,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9,
+          10,
+          14,
+          20,
+          32,
+          37,
+          49,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.137520082212162,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8562533470353603,
+        "per_layer": [
+          5.599854830529271,
+          5.490000109365334,
+          5.277948870192369,
+          5.314502537500504,
+          5.101883680990058,
+          4.915664467318323,
+          4.985714489929265,
+          5.026225297492306,
+          5.245087780319416,
+          5.096364582245034,
+          5.3882555466410995,
+          5.055353774089582,
+          5.004542737125582,
+          4.724775405058108,
+          4.888366456642665,
+          5.085780749955674
+        ],
+        "anomalies": [
+          {
+            "layer": 0,
+            "entropy": 5.599854830529271,
+            "z_score": 2.054010123022387,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 79
+      },
+      "tokens": {
+        "total": 79,
+        "prompt": 15,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 0 has high entropy (z=2.05)",
+          "details": {
+            "layer": 0,
+            "entropy": 5.599854830529271,
+            "z_score": 2.054010123022387,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "79 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 79
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__018",
+      "timestamp": "2026-03-02T00:01:51.066961",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.2044753086419753
+      },
+      "load_balance": {
+        "gini_coefficient": 0.19162627797067902,
+        "num_underutilized": 8,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          14,
+          22,
+          26,
+          28,
+          33,
+          41,
+          49,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.9563545202637105,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8260590867106185,
+        "per_layer": [
+          5.515285103549117,
+          5.448662556238964,
+          5.241024109427905,
+          5.18694805940934,
+          4.810574827508586,
+          4.80743037895902,
+          4.7351017237386275,
+          4.88833378871443,
+          4.939907878253703,
+          4.819843967191394,
+          5.072154363020274,
+          4.79196673740851,
+          4.73809762498809,
+          4.59082689106144,
+          4.831481702341834,
+          4.884032612408145
+        ],
+        "anomalies": [
+          {
+            "layer": 0,
+            "entropy": 5.515285103549117,
+            "z_score": 2.1845487124230667,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 81
+      },
+      "tokens": {
+        "total": 81,
+        "prompt": 17,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 0 has high entropy (z=2.18)",
+          "details": {
+            "layer": 0,
+            "entropy": 5.515285103549117,
+            "z_score": 2.1845487124230667,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "81 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 81
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__019",
+      "timestamp": "2026-03-02T00:01:51.080755",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.20369664634146342
+      },
+      "load_balance": {
+        "gini_coefficient": 0.17599264005335366,
+        "num_underutilized": 5,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          26,
+          49,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.0389422828212815,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8398237138035469,
+        "per_layer": [
+          5.5548371462224795,
+          5.47380153049968,
+          5.237712134974511,
+          5.3127236743727675,
+          4.944228192595547,
+          4.897527027612494,
+          4.752256108746159,
+          4.908764946462739,
+          5.051174507568128,
+          4.904587643007562,
+          5.238509992239531,
+          4.957690467537623,
+          4.874215927895877,
+          4.723271973103455,
+          4.877329633134682,
+          4.914445619167286
+        ],
+        "anomalies": [
+          {
+            "layer": 0,
+            "entropy": 5.5548371462224795,
+            "z_score": 2.1388545146986195,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 82
+      },
+      "tokens": {
+        "total": 82,
+        "prompt": 18,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 0 has high entropy (z=2.14)",
+          "details": {
+            "layer": 0,
+            "entropy": 5.5548371462224795,
+            "z_score": 2.1388545146986195,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "82 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 82
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "code__020",
+      "timestamp": "2026-03-02T00:01:51.093030",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1930650684931507
+      },
+      "load_balance": {
+        "gini_coefficient": 0.15922316459760275,
+        "num_underutilized": 7,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          7,
+          10,
+          19,
+          26,
+          49,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.25103812656569,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8751730210942816,
+        "per_layer": [
+          5.50696862251906,
+          5.5290545368968536,
+          5.2771084316884185,
+          5.449347603493301,
+          5.234419837052499,
+          4.964631608754336,
+          5.2213184511231425,
+          5.35848746688526,
+          5.45281112411226,
+          5.384809332887196,
+          5.633206299205328,
+          5.205093997383561,
+          5.084953670907718,
+          4.845895078390391,
+          4.827204150551312,
+          5.0412998132004025
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 73
+      },
+      "tokens": {
+        "total": 73,
+        "prompt": 9,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "73 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 73
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__001",
+      "timestamp": "2026-03-02T00:01:51.105744",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18760416666666666
+      },
+      "load_balance": {
+        "gini_coefficient": 0.14636393229166667,
+        "num_underutilized": 2,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          53,
+          56
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.383210546804614,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.897201757800769,
+        "per_layer": [
+          5.56800213161062,
+          5.600738620970787,
+          5.291316492457975,
+          5.524857801989394,
+          5.253316944423417,
+          5.281154361350357,
+          5.251041303790333,
+          5.423588031612542,
+          5.517560275756633,
+          5.474681560672163,
+          5.685681734134821,
+          5.395760668733284,
+          5.357543276320447,
+          5.165380394696227,
+          5.055904057337133,
+          5.2848410930177
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 75,
+        "prompt": 11,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__002",
+      "timestamp": "2026-03-02T00:01:51.118682",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1875
+      },
+      "load_balance": {
+        "gini_coefficient": 0.14448627672697367,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9,
+          50,
+          60
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.348708683929527,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8914514473215878,
+        "per_layer": [
+          5.4790284817602934,
+          5.564572044464934,
+          5.310285645283362,
+          5.485208276378122,
+          5.332769303570144,
+          5.157859027005071,
+          5.205538848873873,
+          5.2148786273926895,
+          5.451073625891241,
+          5.456868485161937,
+          5.659141425271278,
+          5.462455906311595,
+          5.268732165912217,
+          5.209440693707215,
+          5.094785668167296,
+          5.226700717721144
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 76,
+        "prompt": 12,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (98.7%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__003",
+      "timestamp": "2026-03-02T00:01:51.131360",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18854166666666666
+      },
+      "load_balance": {
+        "gini_coefficient": 0.15461263020833332,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9,
+          50,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.256414316132762,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8760690526887936,
+        "per_layer": [
+          5.572789027563362,
+          5.627374329710714,
+          5.277883469881343,
+          5.443013624878361,
+          5.244402072839844,
+          4.997730483238333,
+          5.205280024911255,
+          5.298198800103396,
+          5.290521341189579,
+          5.41875738121865,
+          5.578552301528723,
+          5.181820400538594,
+          5.104422597137782,
+          5.053294795104704,
+          4.746270274415169,
+          5.062318133864374
+        ],
+        "anomalies": [
+          {
+            "layer": 14,
+            "entropy": 4.746270274415169,
+            "z_score": 2.2217721089796845,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 75,
+        "prompt": 11,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 14 has low entropy (z=2.22)",
+          "details": {
+            "layer": 14,
+            "entropy": 4.746270274415169,
+            "z_score": 2.2217721089796845,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__004",
+      "timestamp": "2026-03-02T00:01:51.144065",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19166666666666668
+      },
+      "load_balance": {
+        "gini_coefficient": 0.16075520833333334,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          44,
+          53,
+          60
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.359125326428771,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8931875544047951,
+        "per_layer": [
+          5.501597501094783,
+          5.626594599439709,
+          5.44328046546137,
+          5.526730685169046,
+          5.315771928622642,
+          5.189342566392822,
+          5.300933377709334,
+          5.3763644565323965,
+          5.414937788161709,
+          5.42209411895963,
+          5.622833875773312,
+          5.35360491315073,
+          5.326599399635908,
+          5.140355591070993,
+          5.010343307208973,
+          5.174620648476971
+        ],
+        "anomalies": [
+          {
+            "layer": 14,
+            "entropy": 5.010343307208973,
+            "z_score": 2.096899375975697,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 75,
+        "prompt": 11,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 14 has low entropy (z=2.10)",
+          "details": {
+            "layer": 14,
+            "entropy": 5.010343307208973,
+            "z_score": 2.096899375975697,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__005",
+      "timestamp": "2026-03-02T00:01:51.157187",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19721554487179488
+      },
+      "load_balance": {
+        "gini_coefficient": 0.16040352063301283,
+        "num_underutilized": 2,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          7,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.343669698507569,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8906116164179282,
+        "per_layer": [
+          5.469062877594308,
+          5.442457263587777,
+          5.405942652840841,
+          5.49309750340233,
+          5.321033750681945,
+          5.192056595800654,
+          5.280969008938989,
+          5.373577444562758,
+          5.436426514858769,
+          5.387381865334877,
+          5.54950466178669,
+          5.490200391584233,
+          5.227693872768445,
+          5.202958226771269,
+          5.037650036701247,
+          5.188702508905976
+        ],
+        "anomalies": [
+          {
+            "layer": 14,
+            "entropy": 5.037650036701247,
+            "z_score": 2.215438526374023,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 78
+      },
+      "tokens": {
+        "total": 78,
+        "prompt": 14,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 14 has low entropy (z=2.22)",
+          "details": {
+            "layer": 14,
+            "entropy": 5.037650036701247,
+            "z_score": 2.215438526374023,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "78 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 78
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__006",
+      "timestamp": "2026-03-02T00:01:51.169619",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19594594594594594
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1641845703125,
+        "num_underutilized": 5,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9,
+          37,
+          44,
+          50,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.241593919779865,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8735989866299775,
+        "per_layer": [
+          5.4668945165188205,
+          5.562632356371347,
+          5.193009189338227,
+          5.360021186288201,
+          5.321434945728069,
+          5.063116643039603,
+          5.005531815871158,
+          5.232566686701008,
+          5.331521205262253,
+          5.352072116175211,
+          5.545082503710515,
+          5.303791241842028,
+          5.077239577608171,
+          5.129741263698059,
+          4.9209452487891365,
+          4.999902219536026
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 74
+      },
+      "tokens": {
+        "total": 74,
+        "prompt": 10,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "74 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 74
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__007",
+      "timestamp": "2026-03-02T00:01:51.182085",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19161739864864866
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1524460251266892,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          19,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.315312676871947,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8858854461453246,
+        "per_layer": [
+          5.56347120321449,
+          5.663053789046817,
+          5.325351878859886,
+          5.480593318770596,
+          5.392345282081192,
+          5.160268528747159,
+          5.104621030319491,
+          5.257680205333917,
+          5.448126387047733,
+          5.401581021801887,
+          5.592531221797243,
+          5.350635046214098,
+          5.157958122827337,
+          5.089459158451468,
+          4.956139412301666,
+          5.101187223136176
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 74
+      },
+      "tokens": {
+        "total": 74,
+        "prompt": 10,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "74 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 74
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__008",
+      "timestamp": "2026-03-02T00:01:51.194762",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19041666666666668
+      },
+      "load_balance": {
+        "gini_coefficient": 0.161083984375,
+        "num_underutilized": 5,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          7,
+          19,
+          37,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.314220510835129,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8857034184725214,
+        "per_layer": [
+          5.508201187571523,
+          5.620443429547232,
+          5.336513801984897,
+          5.479295718968927,
+          5.345359629612365,
+          5.099170867925501,
+          5.125817092920238,
+          5.229110793922628,
+          5.363080959382288,
+          5.32005267901901,
+          5.615531665723569,
+          5.338750301229556,
+          5.206919795677626,
+          5.185238481129056,
+          5.055616675109165,
+          5.198425093638476
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 75,
+        "prompt": 11,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__009",
+      "timestamp": "2026-03-02T00:01:51.207711",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1911525974025974
+      },
+      "load_balance": {
+        "gini_coefficient": 0.14588512073863635,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          44,
+          51,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.29755356720616,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.88292559453436,
+        "per_layer": [
+          5.49659168275755,
+          5.6158558353272205,
+          5.382389882676761,
+          5.469075866417268,
+          5.233244254554798,
+          5.27458653132589,
+          5.197734354754745,
+          5.299825302455587,
+          5.42456234177308,
+          5.393599988037999,
+          5.532080835841903,
+          5.217646546512604,
+          5.245794228897753,
+          5.079342281148599,
+          4.87469229474813,
+          5.023834848068666
+        ],
+        "anomalies": [
+          {
+            "layer": 14,
+            "entropy": 4.87469229474813,
+            "z_score": 2.2153401526828436,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 77
+      },
+      "tokens": {
+        "total": 77,
+        "prompt": 13,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 14 has low entropy (z=2.22)",
+          "details": {
+            "layer": 14,
+            "entropy": 4.87469229474813,
+            "z_score": 2.2153401526828436,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "77 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 77
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__010",
+      "timestamp": "2026-03-02T00:01:51.220039",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18653681506849315
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1563068546660959,
+        "num_underutilized": 5,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          24,
+          44,
+          51,
+          53,
+          60
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.128103605693694,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8546839342822823,
+        "per_layer": [
+          5.449292383564843,
+          5.511595734267419,
+          5.204059092624885,
+          5.279065977774789,
+          5.038419944055512,
+          4.884411956082396,
+          5.024823607517863,
+          5.129220857010495,
+          5.179412367064205,
+          5.285293974066601,
+          5.481602731315918,
+          4.98276889405237,
+          4.951066165963073,
+          4.960395693382736,
+          4.68161789816646,
+          5.006610414189543
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 73
+      },
+      "tokens": {
+        "total": 73,
+        "prompt": 9,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "73 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 73
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__011",
+      "timestamp": "2026-03-02T00:01:51.232472",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.20048564189189189
+      },
+      "load_balance": {
+        "gini_coefficient": 0.18672138935810811,
+        "num_underutilized": 10,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          7,
+          9,
+          10,
+          24,
+          44,
+          49,
+          50,
+          51,
+          53,
+          60
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.042567729324981,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8404279548874968,
+        "per_layer": [
+          5.525342111838159,
+          5.57454972211494,
+          5.222156663436855,
+          5.256309477780978,
+          5.064809381917665,
+          4.769049647489175,
+          4.8136144967553465,
+          5.0102527893234985,
+          5.090219383175333,
+          5.137089964449245,
+          5.392173918491238,
+          4.8970903503885985,
+          4.7806092341208695,
+          4.707439280249159,
+          4.6165634010849095,
+          4.823813846583717
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 74
+      },
+      "tokens": {
+        "total": 74,
+        "prompt": 10,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "74 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 74
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__012",
+      "timestamp": "2026-03-02T00:01:51.244790",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1781892123287671
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1268695151969178,
+        "num_underutilized": 1,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.351577081997712,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8919295136662854,
+        "per_layer": [
+          5.5680547795973165,
+          5.654738940445895,
+          5.353755857666463,
+          5.503759833602542,
+          5.344014397947679,
+          5.260946692964625,
+          5.030564861771933,
+          5.259200301397965,
+          5.427788113200925,
+          5.485574976782131,
+          5.577406394727926,
+          5.322190282971126,
+          5.3105877888748845,
+          5.187641929935932,
+          5.057269891046823,
+          5.281738269029228
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 73
+      },
+      "tokens": {
+        "total": 73,
+        "prompt": 9,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "73 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 73
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__013",
+      "timestamp": "2026-03-02T00:01:51.257196",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18982263513513514
+      },
+      "load_balance": {
+        "gini_coefficient": 0.16083258551520271,
+        "num_underutilized": 6,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          7,
+          9,
+          39,
+          50,
+          51,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.167998127783761,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8613330212972935,
+        "per_layer": [
+          5.465172188307883,
+          5.556920056821967,
+          5.139306534962888,
+          5.328130477209368,
+          5.14092883284191,
+          4.995419790610226,
+          5.098203345759316,
+          5.181327482883984,
+          5.21933043711231,
+          5.2545103731650755,
+          5.506459161480258,
+          5.01666467005209,
+          5.018732806647979,
+          4.964853223893723,
+          4.758171547257638,
+          5.043839115533564
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 74
+      },
+      "tokens": {
+        "total": 74,
+        "prompt": 10,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "74 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 74
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__014",
+      "timestamp": "2026-03-02T00:01:51.270037",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18225740131578946
+      },
+      "load_balance": {
+        "gini_coefficient": 0.14081453022203946,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          4,
+          9,
+          56
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.353527280676454,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8922545467794091,
+        "per_layer": [
+          5.611618319695888,
+          5.565113278262873,
+          5.414011725672085,
+          5.528219408077125,
+          5.24127526655484,
+          5.096871109431393,
+          5.24212464950798,
+          5.389026529660813,
+          5.395940504309458,
+          5.516565624884339,
+          5.593993815385798,
+          5.30446550543602,
+          5.332494374329986,
+          5.197258180594736,
+          4.979110322199717,
+          5.24834787682022
+        ],
+        "anomalies": [
+          {
+            "layer": 14,
+            "entropy": 4.979110322199717,
+            "z_score": 2.1129071950612954,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 76
+      },
+      "tokens": {
+        "total": 76,
+        "prompt": 12,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 14 has low entropy (z=2.11)",
+          "details": {
+            "layer": 14,
+            "entropy": 4.979110322199717,
+            "z_score": 2.1129071950612954,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "76 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 76
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__015",
+      "timestamp": "2026-03-02T00:01:51.282799",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1903125
+      },
+      "load_balance": {
+        "gini_coefficient": 0.15953776041666667,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          25,
+          45,
+          60
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.22068896638166,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8701148277302767,
+        "per_layer": [
+          5.38042017276085,
+          5.5820296934592015,
+          5.378307976561056,
+          5.349088250854154,
+          5.048384273369149,
+          5.125021429624801,
+          5.069977905302835,
+          5.074687960452695,
+          5.305454423281107,
+          5.247411609665286,
+          5.520600397891931,
+          5.2972523068578825,
+          5.143376673546055,
+          4.988316662688369,
+          4.9923538461657895,
+          5.028339879625401
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 75,
+        "prompt": 11,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__016",
+      "timestamp": "2026-03-02T00:01:51.295476",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1921875
+      },
+      "load_balance": {
+        "gini_coefficient": 0.147529296875,
+        "num_underutilized": 2,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          45,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.284389105240819,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8807315175401365,
+        "per_layer": [
+          5.549270674581681,
+          5.597356632769869,
+          5.240197103103232,
+          5.5304425318360355,
+          5.279162079102289,
+          5.033075285411321,
+          5.204691451388434,
+          5.174069766360063,
+          5.303365943496602,
+          5.432552514271573,
+          5.565312977545862,
+          5.220845134486346,
+          5.248132566369319,
+          5.1400843999320545,
+          4.891864015825026,
+          5.1398026073734
+        ],
+        "anomalies": [
+          {
+            "layer": 14,
+            "entropy": 4.891864015825026,
+            "z_score": 2.0026035530847963,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 75,
+        "prompt": 11,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 14 has low entropy (z=2.00)",
+          "details": {
+            "layer": 14,
+            "entropy": 4.891864015825026,
+            "z_score": 2.0026035530847963,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__017",
+      "timestamp": "2026-03-02T00:01:51.308138",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.185625
+      },
+      "load_balance": {
+        "gini_coefficient": 0.16537109375,
+        "num_underutilized": 8,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9,
+          39,
+          45,
+          49,
+          50,
+          51,
+          53,
+          60
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.1706349932832945,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8617724988805491,
+        "per_layer": [
+          5.488186154761741,
+          5.492461680595255,
+          5.1494763103693595,
+          5.395405596647479,
+          5.08438371875077,
+          5.0446600173664535,
+          5.064639984504515,
+          5.220835100188273,
+          5.23769732637092,
+          5.221369362910375,
+          5.549003232534261,
+          5.137104732989589,
+          5.008210862592102,
+          4.8923785363016,
+          4.735884603248078,
+          5.008462672401938
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 75,
+        "prompt": 11,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__018",
+      "timestamp": "2026-03-02T00:01:51.320884",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19375
+      },
+      "load_balance": {
+        "gini_coefficient": 0.14930989583333334,
+        "num_underutilized": 4,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          51,
+          53,
+          56,
+          60
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.276865547644282,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.879477591274047,
+        "per_layer": [
+          5.510630640973724,
+          5.582726784660619,
+          5.294123996098912,
+          5.480986397917959,
+          5.269398240093488,
+          5.0070062917532665,
+          5.1190662780658105,
+          5.285653377665217,
+          5.3744740638607,
+          5.448354875900208,
+          5.569566428830345,
+          5.149015292350452,
+          5.240857513428579,
+          5.029490367191452,
+          4.890028338475196,
+          5.178469875042581
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 75,
+        "prompt": 11,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__019",
+      "timestamp": "2026-03-02T00:01:51.333834",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.20231331168831168
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1717671976461039,
+        "num_underutilized": 7,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          1,
+          10,
+          20,
+          22,
+          37,
+          41,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.048853287237197,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8414755478728662,
+        "per_layer": [
+          5.4719846340353655,
+          5.53961680929306,
+          5.300768868056093,
+          5.215179398650683,
+          4.937961645367949,
+          4.706870692756258,
+          4.923537213362971,
+          4.908593417374779,
+          5.035655959031273,
+          5.0496084885502,
+          5.154233942108587,
+          4.911350408969392,
+          4.929999808194986,
+          4.816538794920304,
+          4.964685746220683,
+          4.915066768902557
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.53961680929306,
+            "z_score": 2.196262231393892,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 77
+      },
+      "tokens": {
+        "total": 77,
+        "prompt": 13,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.20)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.53961680929306,
+            "z_score": 2.196262231393892,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "77 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 77
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "factual__020",
+      "timestamp": "2026-03-02T00:01:51.346853",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18922483766233766
+      },
+      "load_balance": {
+        "gini_coefficient": 0.14837408685064934,
+        "num_underutilized": 2,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          26,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.278493426545046,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8797489044241743,
+        "per_layer": [
+          5.412571899267761,
+          5.493423140242341,
+          5.3253104286179065,
+          5.548043570998357,
+          5.273341627013126,
+          5.245577152280742,
+          5.209983685829849,
+          5.30681397076377,
+          5.355249193869652,
+          5.387901725965473,
+          5.599005279591351,
+          5.268679404782349,
+          5.166511120801535,
+          5.03594764070191,
+          4.874896353515824,
+          4.9526386304787815
+        ],
+        "anomalies": [
+          {
+            "layer": 14,
+            "entropy": 4.874896353515824,
+            "z_score": 2.0725360730610216,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 77
+      },
+      "tokens": {
+        "total": 77,
+        "prompt": 13,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 14 has low entropy (z=2.07)",
+          "details": {
+            "layer": 14,
+            "entropy": 4.874896353515824,
+            "z_score": 2.0725360730610216,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "77 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 77
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__001",
+      "timestamp": "2026-03-02T00:01:51.363082",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19417317708333334
+      },
+      "load_balance": {
+        "gini_coefficient": 0.18896484375,
+        "num_underutilized": 10,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          3,
+          10,
+          22,
+          33,
+          40,
+          41,
+          49,
+          59,
+          60,
+          63
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.078701731733331,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8464502886222219,
+        "per_layer": [
+          5.348871664429021,
+          5.42419607076795,
+          5.28550335817518,
+          5.3537091287264,
+          5.121539400283071,
+          5.026257963928403,
+          4.829324522671602,
+          4.907784753755401,
+          5.004349753685384,
+          4.923914808886048,
+          5.079379342950841,
+          4.784691029088657,
+          4.982061129948495,
+          4.960645775750816,
+          5.127278653241603,
+          5.099720351444426
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 96
+      },
+      "tokens": {
+        "total": 96,
+        "prompt": 32,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "96 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 96
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__002",
+      "timestamp": "2026-03-02T00:01:51.377080",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1929593373493976
+      },
+      "load_balance": {
+        "gini_coefficient": 0.16147402108433734,
+        "num_underutilized": 5,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          40,
+          49,
+          53,
+          59,
+          60
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.281197864037482,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8801996440062471,
+        "per_layer": [
+          5.541946266410161,
+          5.478834899389301,
+          5.493740891858345,
+          5.555859258435367,
+          5.233116388661373,
+          5.115956970655104,
+          4.981738361971219,
+          5.105765542477456,
+          5.294576475095123,
+          5.2679139771540004,
+          5.494713297846769,
+          5.222466948385893,
+          5.27829947088192,
+          5.127310399849884,
+          5.175103638273946,
+          5.131823037253851
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 83
+      },
+      "tokens": {
+        "total": 83,
+        "prompt": 19,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "83 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 83
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__003",
+      "timestamp": "2026-03-02T00:01:51.390901",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19864710365853658
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1870534012957317,
+        "num_underutilized": 8,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          3,
+          10,
+          19,
+          26,
+          49,
+          50,
+          53,
+          63
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.054094204352339,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8423490340587231,
+        "per_layer": [
+          5.321701220461544,
+          5.442818279292148,
+          5.181210177738421,
+          5.282634598744476,
+          5.138371155835836,
+          4.885558190955768,
+          4.799504664207631,
+          4.8603815865982405,
+          5.135255054660848,
+          4.986128592809027,
+          5.2171788867229765,
+          4.957031659971675,
+          4.97348817170989,
+          4.88730116151548,
+          4.914522637796721,
+          4.88242123061675
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.442818279292148,
+            "z_score": 2.078839151320124,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 82
+      },
+      "tokens": {
+        "total": 82,
+        "prompt": 18,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.08)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.442818279292148,
+            "z_score": 2.078839151320124,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "82 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 82
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__004",
+      "timestamp": "2026-03-02T00:01:51.404949",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1846762048192771
+      },
+      "load_balance": {
+        "gini_coefficient": 0.14012789439006024,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          29,
+          50,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.403029876201149,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9005049793668581,
+        "per_layer": [
+          5.715964804216725,
+          5.540912435701042,
+          5.5784992897914005,
+          5.4589887645315525,
+          5.278638447132769,
+          5.22952434764578,
+          5.083237931753935,
+          5.317658625456743,
+          5.363929370404378,
+          5.431426044504765,
+          5.5496383146590285,
+          5.433317068394996,
+          5.374636591006555,
+          5.4047051940961515,
+          5.455025367926619,
+          5.2323754219959415
+        ],
+        "anomalies": [
+          {
+            "layer": 0,
+            "entropy": 5.715964804216725,
+            "z_score": 2.0765209632594237,
+            "direction": "high"
+          },
+          {
+            "layer": 6,
+            "entropy": 5.083237931753935,
+            "z_score": 2.1220215996249583,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 83
+      },
+      "tokens": {
+        "total": 83,
+        "prompt": 19,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 0 has high entropy (z=2.08)",
+          "details": {
+            "layer": 0,
+            "entropy": 5.715964804216725,
+            "z_score": 2.0765209632594237,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 6 has low entropy (z=2.12)",
+          "details": {
+            "layer": 6,
+            "entropy": 5.083237931753935,
+            "z_score": 2.1220215996249583,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "83 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 83
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__005",
+      "timestamp": "2026-03-02T00:01:51.418488",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.194140625
+      },
+      "load_balance": {
+        "gini_coefficient": 0.150457763671875,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          19,
+          26,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.3332231027560475,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.888870517126008,
+        "per_layer": [
+          5.497993275379102,
+          5.619951270529089,
+          5.378025881789518,
+          5.385239541903389,
+          5.252506028635261,
+          5.27212047761179,
+          5.084418538978249,
+          5.288037655466565,
+          5.411142007188492,
+          5.439039370890079,
+          5.623116455085708,
+          5.326330957807538,
+          5.313433531472017,
+          5.179358056449959,
+          5.140659590122651,
+          5.120197004787349
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 80
+      },
+      "tokens": {
+        "total": 80,
+        "prompt": 16,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "80 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 80
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__006",
+      "timestamp": "2026-03-02T00:01:51.432397",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19681852409638553
+      },
+      "load_balance": {
+        "gini_coefficient": 0.18919721856174698,
+        "num_underutilized": 10,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          3,
+          10,
+          12,
+          19,
+          22,
+          26,
+          28,
+          49,
+          50,
+          63
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.967446351131791,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8279077251886319,
+        "per_layer": [
+          5.413884242563476,
+          5.36989052115124,
+          5.092188357648613,
+          5.1093161816998185,
+          5.018124291484226,
+          4.841830708758475,
+          4.690285023596643,
+          4.724870692384729,
+          4.993436817704922,
+          4.977254637085101,
+          5.0570161282898995,
+          4.813614984292763,
+          4.8519436782373155,
+          4.785896540657896,
+          4.823383788237595,
+          4.91620502431594
+        ],
+        "anomalies": [
+          {
+            "layer": 0,
+            "entropy": 5.413884242563476,
+            "z_score": 2.209682371002171,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 83
+      },
+      "tokens": {
+        "total": 83,
+        "prompt": 19,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 0 has high entropy (z=2.21)",
+          "details": {
+            "layer": 0,
+            "entropy": 5.413884242563476,
+            "z_score": 2.209682371002171,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "83 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 83
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__007",
+      "timestamp": "2026-03-02T00:01:51.445313",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19592927631578946
+      },
+      "load_balance": {
+        "gini_coefficient": 0.17133853310032895,
+        "num_underutilized": 6,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          3,
+          19,
+          26,
+          28,
+          40,
+          49
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.229095456634988,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8715159094391646,
+        "per_layer": [
+          5.482514387690802,
+          5.481443866207322,
+          5.439785554656153,
+          5.422014734877264,
+          5.190513590884152,
+          5.0825328165143775,
+          4.995828577383826,
+          5.044096721409027,
+          5.238244337791088,
+          5.21979144401887,
+          5.379444499084274,
+          5.047366834738492,
+          5.135241319692374,
+          5.057876721922582,
+          5.208640038060322,
+          5.240191861228883
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 76
+      },
+      "tokens": {
+        "total": 76,
+        "prompt": 12,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "76 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 76
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__008",
+      "timestamp": "2026-03-02T00:01:51.458549",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18459535256410256
+      },
+      "load_balance": {
+        "gini_coefficient": 0.13971729767628205,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          3,
+          29,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.436372288711897,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9060620481186494,
+        "per_layer": [
+          5.540297537310399,
+          5.654923505632376,
+          5.484480287576125,
+          5.4510775268009795,
+          5.409270548982269,
+          5.285235329079974,
+          5.080101951455101,
+          5.345827924564041,
+          5.465374074530225,
+          5.515902668440876,
+          5.644365907418833,
+          5.478225972580297,
+          5.403408228220141,
+          5.475732440850076,
+          5.4408253535143,
+          5.306907362434338
+        ],
+        "anomalies": [
+          {
+            "layer": 6,
+            "entropy": 5.080101951455101,
+            "z_score": 2.6399652054698426,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 78
+      },
+      "tokens": {
+        "total": 78,
+        "prompt": 14,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 6 has low entropy (z=2.64)",
+          "details": {
+            "layer": 6,
+            "entropy": 5.080101951455101,
+            "z_score": 2.6399652054698426,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "78 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 78
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__009",
+      "timestamp": "2026-03-02T00:01:51.473298",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19371448863636365
+      },
+      "load_balance": {
+        "gini_coefficient": 0.17316228693181818,
+        "num_underutilized": 8,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          3,
+          10,
+          26,
+          28,
+          49,
+          50,
+          53,
+          63
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.110572724347177,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8517621207245295,
+        "per_layer": [
+          5.3500117335543385,
+          5.399467924867897,
+          5.179680484868232,
+          5.272421583864321,
+          5.089802562323288,
+          4.929303167858166,
+          4.891443612826333,
+          4.934001509555534,
+          5.1576146586602984,
+          5.122602203722909,
+          5.2137430929326,
+          4.989546616599225,
+          5.046047666558983,
+          5.036139459254902,
+          5.0814443316157165,
+          5.075892980492094
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.399467924867897,
+            "z_score": 2.0312413607239583,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 88
+      },
+      "tokens": {
+        "total": 88,
+        "prompt": 24,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.03)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.399467924867897,
+            "z_score": 2.0312413607239583,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "88 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 88
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__010",
+      "timestamp": "2026-03-02T00:01:51.486121",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19983552631578946
+      },
+      "load_balance": {
+        "gini_coefficient": 0.18400814658717105,
+        "num_underutilized": 11,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          3,
+          19,
+          26,
+          28,
+          33,
+          40,
+          41,
+          49,
+          53,
+          59,
+          63
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.097325108500794,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8495541847501323,
+        "per_layer": [
+          5.41699913973848,
+          5.382225660890671,
+          5.288473524192632,
+          5.357902494952185,
+          5.186468127407867,
+          4.981786474366802,
+          4.829705084946853,
+          4.812195782370701,
+          5.073577382343916,
+          5.018434485979856,
+          5.192317512031126,
+          4.891923316053786,
+          5.010418589315573,
+          5.0241262437809615,
+          5.050467893559242,
+          5.040180024082048
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 76
+      },
+      "tokens": {
+        "total": 76,
+        "prompt": 12,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "76 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 76
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__011",
+      "timestamp": "2026-03-02T00:01:51.499916",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18635670731707318
+      },
+      "load_balance": {
+        "gini_coefficient": 0.15813166920731708,
+        "num_underutilized": 4,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          26,
+          40,
+          49
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.1882161788278305,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.864702696471305,
+        "per_layer": [
+          5.553208553234868,
+          5.55106798887396,
+          5.4353843373737325,
+          5.383285934001062,
+          5.129146205791038,
+          5.0246151666424606,
+          4.9390005286673135,
+          4.892366232525421,
+          5.1583249492125764,
+          5.174669799360952,
+          5.312044942342606,
+          5.146826889501992,
+          5.144025368872112,
+          5.053851434156316,
+          5.129159938357114,
+          4.984480592331764
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 82
+      },
+      "tokens": {
+        "total": 82,
+        "prompt": 18,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "82 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 82
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__012",
+      "timestamp": "2026-03-02T00:01:51.513700",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.20550685975609756
+      },
+      "load_balance": {
+        "gini_coefficient": 0.18505859375,
+        "num_underutilized": 9,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          12,
+          14,
+          26,
+          37,
+          41,
+          49,
+          50,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.9777986874363975,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8296331145727329,
+        "per_layer": [
+          5.4597024788515895,
+          5.438336902033781,
+          5.2514734883971075,
+          5.260791717589769,
+          4.890042451763547,
+          4.8200046104535845,
+          4.778108362610144,
+          4.797651439918483,
+          4.9554331049482645,
+          4.8245314177884095,
+          5.256941264451501,
+          4.888907609994198,
+          4.775575092070011,
+          4.597768234585068,
+          4.7927237627930355,
+          4.8567870607338675
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 81
+      },
+      "tokens": {
+        "total": 82,
+        "prompt": 18,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "81 tokens (98.8%) have low routing stability",
+          "details": {
+            "count": 81
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__013",
+      "timestamp": "2026-03-02T00:01:51.555430",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18627635542168675
+      },
+      "load_balance": {
+        "gini_coefficient": 0.15499988234186746,
+        "num_underutilized": 5,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          3,
+          10,
+          28,
+          49,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.280127101789336,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.880021183631556,
+        "per_layer": [
+          5.4725490607438925,
+          5.46184406362906,
+          5.35065950501687,
+          5.391696079806864,
+          5.207441012812399,
+          5.133018239742722,
+          4.987409106623253,
+          5.053792308319249,
+          5.322682672018784,
+          5.304740365952956,
+          5.435561088817446,
+          5.290601279775939,
+          5.278537065620516,
+          5.204970403592352,
+          5.302606734763268,
+          5.28392464139381
+        ],
+        "anomalies": [
+          {
+            "layer": 6,
+            "entropy": 4.987409106623253,
+            "z_score": 2.196474574475063,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 83
+      },
+      "tokens": {
+        "total": 83,
+        "prompt": 19,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 6 has low entropy (z=2.20)",
+          "details": {
+            "layer": 6,
+            "entropy": 4.987409106623253,
+            "z_score": 2.196474574475063,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "83 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 83
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__014",
+      "timestamp": "2026-03-02T00:01:51.569747",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.19663027108433734
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1787668251129518,
+        "num_underutilized": 9,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          12,
+          24,
+          33,
+          37,
+          49,
+          50,
+          59,
+          60,
+          63
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.202078445077393,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8670130741795655,
+        "per_layer": [
+          5.317073038830806,
+          5.496407903482317,
+          5.3619605932126,
+          5.260193847625995,
+          5.177101813238396,
+          5.018723118560226,
+          4.846480227683738,
+          5.12724478182482,
+          5.286762420428559,
+          5.194703336819539,
+          5.498307371578389,
+          5.222624940599623,
+          5.14253474526049,
+          5.1491352103006935,
+          5.086982797828334,
+          5.0470189739637545
+        ],
+        "anomalies": [
+          {
+            "layer": 6,
+            "entropy": 4.846480227683738,
+            "z_score": 2.1587991638398325,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 83
+      },
+      "tokens": {
+        "total": 83,
+        "prompt": 19,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 6 has low entropy (z=2.16)",
+          "details": {
+            "layer": 6,
+            "entropy": 4.846480227683738,
+            "z_score": 2.1587991638398325,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "83 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 83
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__015",
+      "timestamp": "2026-03-02T00:01:51.582967",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18770292207792208
+      },
+      "load_balance": {
+        "gini_coefficient": 0.14001306310876624,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          19,
+          26,
+          53
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.39004939382805,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8983415656380083,
+        "per_layer": [
+          5.514789335570596,
+          5.471583984730897,
+          5.4229423416416,
+          5.49829440693867,
+          5.341989450595497,
+          5.238620850261341,
+          5.180513965665964,
+          5.307857142716867,
+          5.452606952595627,
+          5.433357245491923,
+          5.640405739657263,
+          5.338673518828828,
+          5.406026044912177,
+          5.423447643590757,
+          5.372314655000897,
+          5.197367023049894
+        ],
+        "anomalies": [
+          {
+            "layer": 10,
+            "entropy": 5.640405739657263,
+            "z_score": 2.1310473133080325,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 77
+      },
+      "tokens": {
+        "total": 77,
+        "prompt": 13,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 10 has high entropy (z=2.13)",
+          "details": {
+            "layer": 10,
+            "entropy": 5.640405739657263,
+            "z_score": 2.1310473133080325,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "77 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 77
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__016",
+      "timestamp": "2026-03-02T00:01:51.597516",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18988970588235293
+      },
+      "load_balance": {
+        "gini_coefficient": 0.15984604779411765,
+        "num_underutilized": 6,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          10,
+          22,
+          26,
+          28,
+          49,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.08372492805154,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.84728748800859,
+        "per_layer": [
+          5.428368598428473,
+          5.482388848383403,
+          5.314810350377877,
+          5.25555668504968,
+          5.063239194773995,
+          4.945669075533768,
+          4.855856383471899,
+          4.849381897547951,
+          5.04734090219293,
+          5.0732379699567876,
+          5.158688346982125,
+          4.9059075777273415,
+          5.060997076948847,
+          4.908162720936992,
+          4.975315845270825,
+          5.01467737524174
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.482388848383403,
+            "z_score": 2.1057370110680473,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 85
+      },
+      "tokens": {
+        "total": 85,
+        "prompt": 21,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.11)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.482388848383403,
+            "z_score": 2.1057370110680473,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "85 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 85
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__017",
+      "timestamp": "2026-03-02T00:01:51.611022",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.2088607594936709
+      },
+      "load_balance": {
+        "gini_coefficient": 0.20393159117879747,
+        "num_underutilized": 10,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          3,
+          10,
+          15,
+          22,
+          33,
+          41,
+          49,
+          59,
+          60,
+          63
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 4.85394596978696,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8089909949644932,
+        "per_layer": [
+          5.240457112923638,
+          5.249825321663658,
+          5.07786050712221,
+          5.210651388596043,
+          4.910533613876423,
+          4.697565740937715,
+          4.660416348950887,
+          4.656004266969011,
+          4.774975992817388,
+          4.676559608787914,
+          4.82924449364177,
+          4.509527558560128,
+          4.75822323125687,
+          4.709504800299978,
+          4.8120866094089205,
+          4.889698920778807
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 79
+      },
+      "tokens": {
+        "total": 79,
+        "prompt": 15,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "79 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 79
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__018",
+      "timestamp": "2026-03-02T00:01:51.624485",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.2029246794871795
+      },
+      "load_balance": {
+        "gini_coefficient": 0.18880208333333334,
+        "num_underutilized": 7,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          3,
+          10,
+          19,
+          41,
+          49,
+          50,
+          63
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.007800393186022,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.834633398864337,
+        "per_layer": [
+          5.350742314275208,
+          5.37886711568852,
+          5.124290531830134,
+          5.184257283224195,
+          4.967541202561446,
+          4.856302442213252,
+          4.760192797652001,
+          4.828052749025833,
+          5.026258769429551,
+          4.952327235932801,
+          5.129306147514922,
+          4.9940143847899385,
+          4.8759847874809354,
+          4.871101284021763,
+          4.940713651697889,
+          4.88485359363796
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.37886711568852,
+            "z_score": 2.1155339180379524,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 78
+      },
+      "tokens": {
+        "total": 78,
+        "prompt": 14,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.12)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.37886711568852,
+            "z_score": 2.1155339180379524,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "78 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 78
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__019",
+      "timestamp": "2026-03-02T00:01:51.638200",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.18547453703703703
+      },
+      "load_balance": {
+        "gini_coefficient": 0.15634645061728394,
+        "num_underutilized": 5,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          3,
+          19,
+          28,
+          49,
+          50
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.327874082313539,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8879790137189231,
+        "per_layer": [
+          5.477266740799732,
+          5.522466340032693,
+          5.521264553892819,
+          5.472845523777222,
+          5.348618843026978,
+          5.1305791262874045,
+          5.045617153898049,
+          5.198862171542036,
+          5.374135105139485,
+          5.334398285864143,
+          5.503965905688299,
+          5.3020163597065455,
+          5.263754017336148,
+          5.262478682594549,
+          5.309312405664915,
+          5.178404101765601
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 81
+      },
+      "tokens": {
+        "total": 81,
+        "prompt": 17,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "81 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 81
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "math__020",
+      "timestamp": "2026-03-02T00:01:51.651815",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.16865234375
+      },
+      "load_balance": {
+        "gini_coefficient": 0.10628662109375,
+        "num_underutilized": 2,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          28,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.568399750404524,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9280666250674207,
+        "per_layer": [
+          5.670074642403221,
+          5.712581862252075,
+          5.6662909417428065,
+          5.557271906139377,
+          5.406918217268516,
+          5.263466254160086,
+          5.321256069425604,
+          5.505590577750564,
+          5.55746038454523,
+          5.535537299586619,
+          5.748555532764783,
+          5.696739201709595,
+          5.529642523953147,
+          5.705315065742803,
+          5.705830267529963,
+          5.511865259497993
+        ],
+        "anomalies": [
+          {
+            "layer": 5,
+            "entropy": 5.263466254160086,
+            "z_score": 2.165099093464502,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 80
+      },
+      "tokens": {
+        "total": 80,
+        "prompt": 16,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 5 has low entropy (z=2.17)",
+          "details": {
+            "layer": 5,
+            "entropy": 5.263466254160086,
+            "z_score": 2.165099093464502,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "80 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 80
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__001",
+      "timestamp": "2026-03-02T00:01:51.665979",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.16927083333333334
+      },
+      "load_balance": {
+        "gini_coefficient": 0.10865420386904762,
+        "num_underutilized": 1,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.5656344035175955,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9276057339195992,
+        "per_layer": [
+          5.685624683615226,
+          5.709696909348603,
+          5.6978168681101815,
+          5.6359252264013895,
+          5.420019697595594,
+          5.328698309775671,
+          5.422505662001815,
+          5.414984163202956,
+          5.529142295535102,
+          5.472860903811309,
+          5.769792262008944,
+          5.661873902707879,
+          5.657540337524393,
+          5.488934894174937,
+          5.608106571175792,
+          5.546627769291732
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 84
+      },
+      "tokens": {
+        "total": 84,
+        "prompt": 20,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "84 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 84
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__002",
+      "timestamp": "2026-03-02T00:01:51.679557",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.17373046875
+      },
+      "load_balance": {
+        "gini_coefficient": 0.112445068359375,
+        "num_underutilized": 0,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.53969229797343,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9232820496622384,
+        "per_layer": [
+          5.620233610234156,
+          5.728993530620738,
+          5.5577326280619275,
+          5.454601469701484,
+          5.454208152299603,
+          5.392703750731176,
+          5.385765166367633,
+          5.447010287102463,
+          5.5810985644978395,
+          5.540357217098511,
+          5.660583176180484,
+          5.640527624120733,
+          5.614767199860846,
+          5.5104707548658265,
+          5.5272014277593176,
+          5.518822208072148
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 80
+      },
+      "tokens": {
+        "total": 80,
+        "prompt": 16,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "80 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 80
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__003",
+      "timestamp": "2026-03-02T00:01:51.692387",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.17177220394736842
+      },
+      "load_balance": {
+        "gini_coefficient": 0.11867483038651316,
+        "num_underutilized": 1,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          19
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.522491206554715,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9204152010924526,
+        "per_layer": [
+          5.585245450120862,
+          5.657879905905827,
+          5.574706908065172,
+          5.563437523324228,
+          5.356905345398472,
+          5.351187283509934,
+          5.211945396134601,
+          5.330580365982607,
+          5.544929298761165,
+          5.497670207054033,
+          5.619929477604044,
+          5.653894278239368,
+          5.52109412907739,
+          5.600100314424604,
+          5.639911562057733,
+          5.6504418592154
+        ],
+        "anomalies": [
+          {
+            "layer": 6,
+            "entropy": 5.211945396134601,
+            "z_score": 2.344292731674893,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 76,
+        "prompt": 12,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 6 has low entropy (z=2.34)",
+          "details": {
+            "layer": 6,
+            "entropy": 5.211945396134601,
+            "z_score": 2.344292731674893,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (98.7%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__004",
+      "timestamp": "2026-03-02T00:01:51.704939",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.16269003378378377
+      },
+      "load_balance": {
+        "gini_coefficient": 0.10457136824324324,
+        "num_underutilized": 1,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          46
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.531178634345833,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9218631057243055,
+        "per_layer": [
+          5.59050139252267,
+          5.63956053228898,
+          5.569086697761068,
+          5.464577724745763,
+          5.41248360466552,
+          5.423526524141632,
+          5.425803442795776,
+          5.539609713249022,
+          5.585907887089582,
+          5.547782227747396,
+          5.698539245576244,
+          5.569950124943801,
+          5.498636104789327,
+          5.465531011061611,
+          5.468317121877628,
+          5.599044794277307
+        ],
+        "anomalies": [
+          {
+            "layer": 10,
+            "entropy": 5.698539245576244,
+            "z_score": 2.0688938827087053,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 74
+      },
+      "tokens": {
+        "total": 74,
+        "prompt": 10,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 10 has high entropy (z=2.07)",
+          "details": {
+            "layer": 10,
+            "entropy": 5.698539245576244,
+            "z_score": 2.0688938827087053,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "74 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 74
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__005",
+      "timestamp": "2026-03-02T00:01:51.718350",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.17830300632911392
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1485240308544304,
+        "num_underutilized": 7,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          2,
+          3,
+          24,
+          28,
+          43,
+          51,
+          57
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.414712151309309,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9024520252182181,
+        "per_layer": [
+          5.613038864126765,
+          5.6806076470429465,
+          5.592251723294097,
+          5.356030883060055,
+          5.359738866795229,
+          5.326275361770179,
+          5.214724958378408,
+          5.254189305085212,
+          5.394663752237994,
+          5.389445241682905,
+          5.602352776238844,
+          5.40515266804197,
+          5.37307910591084,
+          5.370223138664684,
+          5.30396894437826,
+          5.39965118424056
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.6806076470429465,
+            "z_score": 2.0313222709524714,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 79
+      },
+      "tokens": {
+        "total": 79,
+        "prompt": 15,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.03)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.6806076470429465,
+            "z_score": 2.0313222709524714,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "79 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 79
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__006",
+      "timestamp": "2026-03-02T00:01:51.731545",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.17868589743589744
+      },
+      "load_balance": {
+        "gini_coefficient": 0.13592998798076922,
+        "num_underutilized": 4,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          4,
+          43,
+          44,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.453834352831326,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9089723921385543,
+        "per_layer": [
+          5.5285732168334105,
+          5.732345671706924,
+          5.674297938327779,
+          5.420366487958395,
+          5.338871587743575,
+          5.3217839817279735,
+          5.411290230684909,
+          5.334998896295725,
+          5.347603854395582,
+          5.500036763401313,
+          5.645458895669243,
+          5.460531275587822,
+          5.418430040389788,
+          5.445267674344107,
+          5.393679815063914,
+          5.287813315170744
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.732345671706924,
+            "z_score": 2.1758151006741833,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 78
+      },
+      "tokens": {
+        "total": 78,
+        "prompt": 14,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.18)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.732345671706924,
+            "z_score": 2.1758151006741833,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "78 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 78
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__007",
+      "timestamp": "2026-03-02T00:01:51.744122",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.16459037162162163
+      },
+      "load_balance": {
+        "gini_coefficient": 0.09446592588682433,
+        "num_underutilized": 1,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          55
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.554329371323627,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9257215618872712,
+        "per_layer": [
+          5.653719461776344,
+          5.746486561482109,
+          5.6019275467008764,
+          5.533420997596383,
+          5.480032874063916,
+          5.405997259765455,
+          5.303175606758295,
+          5.385650014941833,
+          5.531523293237745,
+          5.563263065076252,
+          5.591586420027672,
+          5.568496680705485,
+          5.600163815234089,
+          5.581159939444685,
+          5.6731811659632045,
+          5.649485238403687
+        ],
+        "anomalies": [
+          {
+            "layer": 6,
+            "entropy": 5.303175606758295,
+            "z_score": 2.264872800898139,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 74
+      },
+      "tokens": {
+        "total": 74,
+        "prompt": 10,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 6 has low entropy (z=2.26)",
+          "details": {
+            "layer": 6,
+            "entropy": 5.303175606758295,
+            "z_score": 2.264872800898139,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "74 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 74
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__008",
+      "timestamp": "2026-03-02T00:01:51.756953",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.17557565789473684
+      },
+      "load_balance": {
+        "gini_coefficient": 0.13010767886513158,
+        "num_underutilized": 4,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9,
+          24,
+          49,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.354074675415003,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.8923457792358338,
+        "per_layer": [
+          5.600101187080018,
+          5.678612685743273,
+          5.214151605128912,
+          5.387638634236486,
+          5.218611825097441,
+          5.155715899826732,
+          5.220659613154874,
+          5.388220063429253,
+          5.399003556068118,
+          5.406186034225072,
+          5.623594274400093,
+          5.191668088434014,
+          5.4502281096091565,
+          5.176075376423545,
+          5.1594723451558355,
+          5.395255508627231
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 76
+      },
+      "tokens": {
+        "total": 76,
+        "prompt": 12,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "76 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 76
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__009",
+      "timestamp": "2026-03-02T00:01:51.769874",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.171875
+      },
+      "load_balance": {
+        "gini_coefficient": 0.12085924650493421,
+        "num_underutilized": 4,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          4,
+          16,
+          33,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.586824768257941,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9311374613763235,
+        "per_layer": [
+          5.670503054017777,
+          5.7234091468663015,
+          5.632834233563368,
+          5.632899239077751,
+          5.515377281496083,
+          5.354194061159221,
+          5.45529010863807,
+          5.451918535432431,
+          5.441442122906678,
+          5.6106962193528895,
+          5.687316977155997,
+          5.69397487984923,
+          5.632051950592377,
+          5.659897102118896,
+          5.646490944657374,
+          5.5809004352426115
+        ],
+        "anomalies": [
+          {
+            "layer": 5,
+            "entropy": 5.354194061159221,
+            "z_score": 2.2000823811774133,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 76
+      },
+      "tokens": {
+        "total": 76,
+        "prompt": 12,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 5 has low entropy (z=2.20)",
+          "details": {
+            "layer": 5,
+            "entropy": 5.354194061159221,
+            "z_score": 2.2000823811774133,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "76 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 76
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__010",
+      "timestamp": "2026-03-02T00:01:51.783329",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.17890625
+      },
+      "load_balance": {
+        "gini_coefficient": 0.125738525390625,
+        "num_underutilized": 4,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9,
+          24,
+          29,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.469137206634889,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9115228677724815,
+        "per_layer": [
+          5.54561092762742,
+          5.611018810329653,
+          5.635632617110339,
+          5.402510505404925,
+          5.369478711445569,
+          5.287938127378845,
+          5.126357012290992,
+          5.348119894354031,
+          5.3650842514102495,
+          5.517051981437323,
+          5.64117641927282,
+          5.570307346580447,
+          5.504747664069206,
+          5.551659734253922,
+          5.504720873924142,
+          5.52478042926834
+        ],
+        "anomalies": [
+          {
+            "layer": 6,
+            "entropy": 5.126357012290992,
+            "z_score": 2.5098340845466227,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 80
+      },
+      "tokens": {
+        "total": 80,
+        "prompt": 16,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 6 has low entropy (z=2.51)",
+          "details": {
+            "layer": 6,
+            "entropy": 5.126357012290992,
+            "z_score": 2.5098340845466227,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "80 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 80
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__011",
+      "timestamp": "2026-03-02T00:01:51.796476",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.16155849358974358
+      },
+      "load_balance": {
+        "gini_coefficient": 0.10998222155448718,
+        "num_underutilized": 4,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          5,
+          29,
+          43,
+          44
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.573089059903891,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9288481766506486,
+        "per_layer": [
+          5.658622909588418,
+          5.738375006565373,
+          5.657294429021818,
+          5.61013451688885,
+          5.385022580641806,
+          5.3541096686788965,
+          5.504367604182578,
+          5.415400835884666,
+          5.625359624376598,
+          5.596198954508281,
+          5.733826401263176,
+          5.559916652178695,
+          5.6532884383120265,
+          5.495955587228229,
+          5.57612955430124,
+          5.60542219484161
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 78
+      },
+      "tokens": {
+        "total": 78,
+        "prompt": 14,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "78 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 78
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__012",
+      "timestamp": "2026-03-02T00:01:51.809657",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1686698717948718
+      },
+      "load_balance": {
+        "gini_coefficient": 0.12396396734775642,
+        "num_underutilized": 5,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          23,
+          29,
+          43,
+          51,
+          57
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.43100813330441,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9051680222174016,
+        "per_layer": [
+          5.546136950804643,
+          5.68925774531592,
+          5.544829413920794,
+          5.482363761960737,
+          5.359515557210689,
+          5.27052110575428,
+          5.130547326524748,
+          5.2656181197309255,
+          5.374053521776582,
+          5.425491227021014,
+          5.576466059570254,
+          5.5100868168206185,
+          5.446033993935823,
+          5.356888979938046,
+          5.454007535337318,
+          5.464312017248158
+        ],
+        "anomalies": [
+          {
+            "layer": 6,
+            "entropy": 5.130547326524748,
+            "z_score": 2.2628756584826237,
+            "direction": "low"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 78
+      },
+      "tokens": {
+        "total": 78,
+        "prompt": 14,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 6 has low entropy (z=2.26)",
+          "details": {
+            "layer": 6,
+            "entropy": 5.130547326524748,
+            "z_score": 2.2628756584826237,
+            "direction": "low"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "78 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 78
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__013",
+      "timestamp": "2026-03-02T00:01:51.823114",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1741495253164557
+      },
+      "load_balance": {
+        "gini_coefficient": 0.13275378263449367,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          4,
+          28,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.463883376204153,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9106472293673589,
+        "per_layer": [
+          5.584511834574828,
+          5.744352536073239,
+          5.578504381664845,
+          5.563460873589958,
+          5.4334822141261725,
+          5.251107851905934,
+          5.213402037742462,
+          5.329227146227989,
+          5.4849935634344815,
+          5.543158042960715,
+          5.656209521233816,
+          5.543495369495055,
+          5.469472156270779,
+          5.360407261833575,
+          5.354136115299903,
+          5.312213112832696
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 78
+      },
+      "tokens": {
+        "total": 79,
+        "prompt": 15,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "78 tokens (98.7%) have low routing stability",
+          "details": {
+            "count": 78
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__014",
+      "timestamp": "2026-03-02T00:01:51.836497",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.17286392405063292
+      },
+      "load_balance": {
+        "gini_coefficient": 0.11643653579905064,
+        "num_underutilized": 1,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          9
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.503314872532842,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9172191454221403,
+        "per_layer": [
+          5.560598893547425,
+          5.786853315489237,
+          5.674673044123669,
+          5.531247792564399,
+          5.492680546739634,
+          5.464137209959079,
+          5.415571710138605,
+          5.393832531792581,
+          5.484475951674429,
+          5.488155269368519,
+          5.617950472957031,
+          5.404430299956305,
+          5.399821030878201,
+          5.431405929196952,
+          5.522055378968671,
+          5.385148583170743
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.786853315489237,
+            "z_score": 2.609815610707036,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 79
+      },
+      "tokens": {
+        "total": 79,
+        "prompt": 15,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.61)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.786853315489237,
+            "z_score": 2.609815610707036,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "79 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 79
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__015",
+      "timestamp": "2026-03-02T00:01:51.849185",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.1690625
+      },
+      "load_balance": {
+        "gini_coefficient": 0.12352213541666666,
+        "num_underutilized": 2,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          4,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.55530362534088,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9258839375568133,
+        "per_layer": [
+          5.6231563420518365,
+          5.789839881778558,
+          5.594340641317257,
+          5.548093325700917,
+          5.391289125195654,
+          5.30420698120995,
+          5.371446679279585,
+          5.402427607422772,
+          5.528406126897723,
+          5.540204626583922,
+          5.772831936294564,
+          5.609658557907322,
+          5.6821724180358055,
+          5.586745617222136,
+          5.585064770662987,
+          5.55497336789309
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 75,
+        "prompt": 11,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__016",
+      "timestamp": "2026-03-02T00:01:51.862634",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.17490234375
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1297088623046875,
+        "num_underutilized": 3,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          28,
+          29,
+          43
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.429354242255309,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9048923737092182,
+        "per_layer": [
+          5.442305426880332,
+          5.705594247612975,
+          5.582422541555287,
+          5.480153958921063,
+          5.3934744114385555,
+          5.27228193415261,
+          5.283477706423569,
+          5.349394442957212,
+          5.436310613771888,
+          5.494058503182559,
+          5.550663873596939,
+          5.379144271740398,
+          5.3766985084365455,
+          5.384708369759856,
+          5.438795876045555,
+          5.300183189609602
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.705594247612975,
+            "z_score": 2.4761467839071916,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 80
+      },
+      "tokens": {
+        "total": 80,
+        "prompt": 16,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.48)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.705594247612975,
+            "z_score": 2.4761467839071916,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "80 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 80
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__017",
+      "timestamp": "2026-03-02T00:01:51.876231",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.16705246913580246
+      },
+      "load_balance": {
+        "gini_coefficient": 0.11333550347222222,
+        "num_underutilized": 2,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          24,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.550872159365976,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9251453598943294,
+        "per_layer": [
+          5.629471076300708,
+          5.642818350982383,
+          5.739079418877575,
+          5.6024597825847815,
+          5.3862139319923,
+          5.390680672032855,
+          5.394862730122665,
+          5.465768663159001,
+          5.414388494830265,
+          5.524041528294993,
+          5.680175235231318,
+          5.656747389491705,
+          5.620495014247231,
+          5.597567794480435,
+          5.623012280600233,
+          5.44617218662717
+        ],
+        "anomalies": []
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 81
+      },
+      "tokens": {
+        "total": 81,
+        "prompt": 17,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "81 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 81
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__018",
+      "timestamp": "2026-03-02T00:01:51.889102",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.17454769736842105
+      },
+      "load_balance": {
+        "gini_coefficient": 0.13050922594572367,
+        "num_underutilized": 0,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.487914969071065,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9146524948451775,
+        "per_layer": [
+          5.635603853377301,
+          5.764338653671287,
+          5.634362985289365,
+          5.474235051678564,
+          5.397986456891995,
+          5.309768262053266,
+          5.389250354532808,
+          5.371106507506964,
+          5.49979363671134,
+          5.500954083606509,
+          5.605734904972555,
+          5.470047594311639,
+          5.554995443475535,
+          5.394935178430214,
+          5.45843846416794,
+          5.345088074459764
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.764338653671287,
+            "z_score": 2.295653655871438,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 76
+      },
+      "tokens": {
+        "total": 76,
+        "prompt": 12,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.30)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.764338653671287,
+            "z_score": 2.295653655871438,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "76 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 76
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__019",
+      "timestamp": "2026-03-02T00:01:51.901600",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.17588682432432431
+      },
+      "load_balance": {
+        "gini_coefficient": 0.1331787109375,
+        "num_underutilized": 5,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          24,
+          28,
+          29,
+          43,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.498126921483628,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.9163544869139381,
+        "per_layer": [
+          5.5359168832625,
+          5.774832100853239,
+          5.6602782949030335,
+          5.524693887225429,
+          5.383202222387807,
+          5.3480717834288765,
+          5.305672235571282,
+          5.292318911112675,
+          5.551331349855937,
+          5.591984027343105,
+          5.7018725674533695,
+          5.509548272946272,
+          5.55418090739122,
+          5.427693450621183,
+          5.373534452930164,
+          5.4348993964519705
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.774832100853239,
+            "z_score": 2.017344980222393,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 74
+      },
+      "tokens": {
+        "total": 74,
+        "prompt": 10,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.02)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.774832100853239,
+            "z_score": 2.017344980222393,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "74 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 74
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "story__020",
+      "timestamp": "2026-03-02T00:01:51.914293",
+      "model_name": "unknown",
+      "collapse": {
+        "detected": false,
+        "severity": "none",
+        "ratio": 0.17270833333333332
+      },
+      "load_balance": {
+        "gini_coefficient": 0.12007486979166666,
+        "num_underutilized": 2,
+        "num_overutilized": 0,
+        "num_dead": 0,
+        "underutilized": [
+          8,
+          51
+        ],
+        "overutilized": [],
+        "dead": []
+      },
+      "entropy": {
+        "mean": 5.450832201129096,
+        "max_theoretical": 6.0,
+        "utilization_ratio": 0.908472033521516,
+        "per_layer": [
+          5.600887077739164,
+          5.7080248290969395,
+          5.603195396692148,
+          5.404087430958494,
+          5.360822268793542,
+          5.35279828667298,
+          5.3856489805988845,
+          5.3739283143177845,
+          5.45228216438459,
+          5.506228022673073,
+          5.604167163746184,
+          5.436624858388558,
+          5.2854666325209365,
+          5.382445540194785,
+          5.462397980180713,
+          5.294310271106747
+        ],
+        "anomalies": [
+          {
+            "layer": 1,
+            "entropy": 5.7080248290969395,
+            "z_score": 2.1670130125071085,
+            "direction": "high"
+          }
+        ]
+      },
+      "stability": {
+        "mean_hard": 0.0,
+        "mean_soft": 0.0,
+        "low_stability_count": 75
+      },
+      "tokens": {
+        "total": 75,
+        "prompt": 11,
+        "generation": 64
+      },
+      "alerts": [
+        {
+          "level": "info",
+          "category": "entropy",
+          "message": "Layer 1 has high entropy (z=2.17)",
+          "details": {
+            "layer": 1,
+            "entropy": 5.7080248290969395,
+            "z_score": 2.1670130125071085,
+            "direction": "high"
+          }
+        },
+        {
+          "level": "warning",
+          "category": "stability",
+          "message": "75 tokens (100.0%) have low routing stability",
+          "details": {
+            "count": 75
+          }
+        }
+      ]
+    }
+  ]
+}

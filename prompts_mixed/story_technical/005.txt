@@ -1,0 +1,1 @@
+PROBLEM: User requires escapist fiction. SOLUTION: Instantiate fantasy world with {magic_system: elemental, conflict: ancient_prophecy}. Process character arc. Return optimized narrative.

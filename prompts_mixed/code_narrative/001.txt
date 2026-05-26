@@ -1,0 +1,1 @@
+Imagine a world where numbers live in boxes. A traveler wants to visit each box exactly once and remember what was inside. Describe this journey through 10 boxes holding values 5, 2, 8, 1, 9, 3, 7, 4, 6, 0.

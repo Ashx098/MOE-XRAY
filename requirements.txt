@@ -1,0 +1,32 @@
+# Core dependencies
+torch>=2.0
+transformers>=4.40
+accelerate>=0.27
+safetensors>=0.4
+bitsandbytes>=0.41
+
+# Scientific computing
+scipy>=1.10
+numpy>=1.24
+pandas>=2.0
+
+# CLI and UI
+click>=8.0
+rich>=13.0
+pydantic>=2.0
+
+# Visualization
+streamlit>=1.30
+plotly>=5.18
+matplotlib>=3.8
+seaborn>=0.13
+
+# Optional: Production monitoring
+# prometheus-client>=0.19
+# redis>=5.0
+
+# Optional: Development
+# pytest>=7.0
+# pytest-cov>=4.0
+# ruff>=0.1
+# mypy>=1.0

@@ -1,0 +1,1 @@
+Two travelers, Recursive Rita and Iterative Ivan, both wanted to climb a staircase of 100 steps. They could take 1 or 2 steps at a time. Tell how each would count their ways.

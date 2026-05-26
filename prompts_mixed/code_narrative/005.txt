@@ -1,0 +1,1 @@
+In the kingdom of Linked Lists, each citizen pointed to the next. The king wanted to know if the chain ever looped back. Recount how the royal detective solved this mystery.

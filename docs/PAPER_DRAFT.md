@@ -213,6 +213,20 @@ This validates that routing is task-conditioned beyond what routing constraints 
 | 13 | 1.73 (peak) |
 | 15 | 1.68 |
 
+### 4.5 Geometric Visualization
+
+**Figure 1: PCA Projection of Routing Signatures**
+
+![PCA Projection](reports_80/routing_pca.png)
+
+Two-dimensional PCA projection of 1024-dimensional routing signatures. Each point represents one prompt, colored by task category. PC1 explains 44.6% of variance, PC2 explains 16.8% (total: 61.4%). Task categories form visually distinct clusters, consistent with the quantitative separability measured by the classifier.
+
+**Figure 2: t-SNE Projection (Appendix)**
+
+![t-SNE Projection](reports_80/routing_tsne.png)
+
+Two-dimensional t-SNE projection of routing signatures. Task categories form visually distinct clusters, consistent with the quantitative separability measured by the classifier. Note: t-SNE forces separation for visualization; the PCA plot above provides the primary quantitative evidence.
+
 Peak task differentiation at layer 13, suggesting deeper layers develop stronger task-conditioned routing.
 
 ### 4.4 Classifier Accuracy

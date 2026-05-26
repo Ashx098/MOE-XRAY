@@ -1,0 +1,1 @@
+In a bustling city of data, there lived unsorted citizens. A wise mayor decided to line them up from shortest to tallest. Narrate how 7, 2, 9, 1, 5 became 1, 2, 5, 7, 9.
